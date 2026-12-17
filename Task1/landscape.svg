@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1610" height="1070" viewBox="0 0 1610 1070">
+  <title>Карта текущего ИТ-ландшафта</title>
+  <rect width="1610" height="1070" fill="#FFFFFF" />
+  <text x="41" y="38.9" fill="#006F64" font-size="14" font-weight="bold" font-family="Arial, sans-serif" text-anchor="start">БАНК «СТАНДАРТ»    /    01     ТЕКУЩЕЕ СОСТОЯНИЕ</text>
+  <text x="41" y="79.5" fill="#16324A" font-size="30" font-weight="bold" font-family="Arial, sans-serif" text-anchor="start">Карта текущего ИТ-ландшафта</text>
+  <text x="41" y="111.95" fill="#496479" font-size="17" font-weight="normal" font-family="Arial, sans-serif" text-anchor="start">В каждой ячейке указаны инструменты подразделения. Пустая ячейка означает, что участие в этом процессе в кейсе не описано.</text>
+  <rect x="40" y="150" width="240" height="128" rx="0" fill="#16324A" stroke="#FFFFFF" />
+  <text x="54" y="220.3" fill="#FFFFFF" font-size="18" font-weight="bold" font-family="Arial, sans-serif" text-anchor="start">Подразделение</text>
+  <rect x="280" y="150" width="645" height="48" rx="0" fill="#205992" stroke="#FFFFFF" />
+  <text x="602.5" y="180.65" fill="#FFFFFF" font-size="19" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">Продажи и маркетинг</text>
+  <rect x="925" y="150" width="645" height="48" rx="0" fill="#006F64" stroke="#FFFFFF" />
+  <text x="1247.5" y="180.65" fill="#FFFFFF" font-size="19" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">Поддержка операционных процессов</text>
+  <rect x="280" y="198" width="215" height="80" rx="0" fill="#E4EFFC" stroke="#FFFFFF" />
+  <text x="387.5" y="233.45" fill="#16324A" font-size="17" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">Продажи в сети</text>
+  <text x="387.5" y="254.45" fill="#16324A" font-size="17" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">отделений</text>
+  <rect x="495" y="198" width="215" height="80" rx="0" fill="#E4EFFC" stroke="#FFFFFF" />
+  <text x="602.5" y="233.45" fill="#16324A" font-size="17" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">Продажи через</text>
+  <text x="602.5" y="254.45" fill="#16324A" font-size="17" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">кол-центр</text>
+  <rect x="710" y="198" width="215" height="80" rx="0" fill="#E4EFFC" stroke="#FFFFFF" />
+  <text x="817.5" y="233.45" fill="#16324A" font-size="17" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">Digital-оповещения</text>
+  <text x="817.5" y="254.45" fill="#16324A" font-size="17" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">клиентов</text>
+  <rect x="925" y="198" width="215" height="80" rx="0" fill="#E2F3F0" stroke="#FFFFFF" />
+  <text x="1032.5" y="233.45" fill="#16324A" font-size="17" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">Обслуживание</text>
+  <text x="1032.5" y="254.45" fill="#16324A" font-size="17" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">депозитных процессов</text>
+  <rect x="1140" y="198" width="215" height="80" rx="0" fill="#E2F3F0" stroke="#FFFFFF" />
+  <text x="1247.5" y="233.45" fill="#16324A" font-size="17" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">Обслуживание</text>
+  <text x="1247.5" y="254.45" fill="#16324A" font-size="17" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">кредитных процессов</text>
+  <rect x="1355" y="198" width="215" height="80" rx="0" fill="#E2F3F0" stroke="#FFFFFF" />
+  <text x="1462.5" y="233.45" fill="#16324A" font-size="17" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">Управление</text>
+  <text x="1462.5" y="254.45" fill="#16324A" font-size="17" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">договорами</text>
+  <rect x="40" y="278" width="240" height="90" rx="0" fill="#F1F5F9" stroke="#CEDAE3" />
+  <text x="54" y="318.45" fill="#16324A" font-size="17" font-weight="bold" font-family="Arial, sans-serif" text-anchor="start">Сеть отделений</text>
+  <text x="54" y="339.45" fill="#16324A" font-size="17" font-weight="bold" font-family="Arial, sans-serif" text-anchor="start">Фронт-офис</text>
+  <rect x="280" y="278" width="215" height="90" rx="0" fill="#FFFFFF" stroke="#CEDAE3" />
+  <text x="387.5" y="318.1" fill="#16324A" font-size="16" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">АБС</text>
+  <text x="387.5" y="339.1" fill="#16324A" font-size="16" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Оформление заявок</text>
+  <rect x="495" y="278" width="215" height="90" rx="0" fill="#FFFFFF" stroke="#CEDAE3" />
+  <rect x="710" y="278" width="215" height="90" rx="0" fill="#FFFFFF" stroke="#CEDAE3" />
+  <rect x="925" y="278" width="215" height="90" rx="0" fill="#FFF2DB" stroke="#CEDAE3" />
+  <text x="1032.5" y="318.1" fill="#995015" font-size="16" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">Почта</text>
+  <text x="1032.5" y="339.1" fill="#995015" font-size="16" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Запрос ставки</text>
+  <rect x="1140" y="278" width="215" height="90" rx="0" fill="#FFFFFF" stroke="#CEDAE3" />
+  <text x="1247.5" y="318.1" fill="#16324A" font-size="16" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">АБС</text>
+  <text x="1247.5" y="339.1" fill="#16324A" font-size="16" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Заявка на кредит</text>
+  <rect x="1355" y="278" width="215" height="90" rx="0" fill="#FFFFFF" stroke="#CEDAE3" />
+  <text x="1462.5" y="307.6" fill="#16324A" font-size="16" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">АБС</text>
+  <text x="1462.5" y="328.6" fill="#16324A" font-size="16" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Сканы договоров</text>
+  <text x="1462.5" y="349.6" fill="#16324A" font-size="16" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">по вкладам</text>
+  <rect x="40" y="368" width="240" height="90" rx="0" fill="#F1F5F9" stroke="#CEDAE3" />
+  <text x="54" y="418.95" fill="#16324A" font-size="17" font-weight="bold" font-family="Arial, sans-serif" text-anchor="start">Кол-центр банка</text>
+  <rect x="280" y="368" width="215" height="90" rx="0" fill="#FFFFFF" stroke="#CEDAE3" />
+  <rect x="495" y="368" width="215" height="90" rx="0" fill="#FFFFFF" stroke="#CEDAE3" />
+  <text x="602.5" y="408.1" fill="#16324A" font-size="16" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">Система кол-центра</text>
+  <text x="602.5" y="429.1" fill="#16324A" font-size="16" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Звонки и обращения</text>
+  <rect x="710" y="368" width="215" height="90" rx="0" fill="#FFFFFF" stroke="#CEDAE3" />
+  <rect x="925" y="368" width="215" height="90" rx="0" fill="#FFFFFF" stroke="#CEDAE3" />
+  <text x="1032.5" y="408.1" fill="#16324A" font-size="16" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">Система кол-центра</text>
+  <text x="1032.5" y="429.1" fill="#16324A" font-size="16" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Заявка в АБС</text>
+  <rect x="1140" y="368" width="215" height="90" rx="0" fill="#FFFFFF" stroke="#CEDAE3" />
+  <rect x="1355" y="368" width="215" height="90" rx="0" fill="#FFFFFF" stroke="#CEDAE3" />
+  <rect x="40" y="458" width="240" height="90" rx="0" fill="#F1F5F9" stroke="#CEDAE3" />
+  <text x="54" y="498.45" fill="#16324A" font-size="17" font-weight="bold" font-family="Arial, sans-serif" text-anchor="start">Партнёрский</text>
+  <text x="54" y="519.45" fill="#16324A" font-size="17" font-weight="bold" font-family="Arial, sans-serif" text-anchor="start">кол-центр</text>
+  <rect x="280" y="458" width="215" height="90" rx="0" fill="#FFFFFF" stroke="#CEDAE3" />
+  <rect x="495" y="458" width="215" height="90" rx="0" fill="#FFFFFF" stroke="#CEDAE3" />
+  <text x="602.5" y="498.1" fill="#16324A" font-size="16" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">Внешняя система</text>
+  <text x="602.5" y="519.1" fill="#16324A" font-size="16" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Скрипты банка</text>
+  <rect x="710" y="458" width="215" height="90" rx="0" fill="#FFFFFF" stroke="#CEDAE3" />
+  <rect x="925" y="458" width="215" height="90" rx="0" fill="#FFFFFF" stroke="#CEDAE3" />
+  <rect x="1140" y="458" width="215" height="90" rx="0" fill="#FFFFFF" stroke="#CEDAE3" />
+  <rect x="1355" y="458" width="215" height="90" rx="0" fill="#FFFFFF" stroke="#CEDAE3" />
+  <rect x="40" y="548" width="240" height="90" rx="0" fill="#F1F5F9" stroke="#CEDAE3" />
+  <text x="54" y="598.95" fill="#16324A" font-size="17" font-weight="bold" font-family="Arial, sans-serif" text-anchor="start">Бэк-офис депозитов</text>
+  <rect x="280" y="548" width="215" height="90" rx="0" fill="#FFF2DB" stroke="#CEDAE3" />
+  <text x="387.5" y="588.1" fill="#995015" font-size="16" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">Почта</text>
+  <text x="387.5" y="609.1" fill="#995015" font-size="16" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Ответ отделению</text>
+  <rect x="495" y="548" width="215" height="90" rx="0" fill="#FFFFFF" stroke="#CEDAE3" />
+  <text x="602.5" y="588.1" fill="#16324A" font-size="16" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">АБС</text>
+  <text x="602.5" y="609.1" fill="#16324A" font-size="16" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Заявки по звонкам</text>
+  <rect x="710" y="548" width="215" height="90" rx="0" fill="#FFFFFF" stroke="#CEDAE3" />
+  <text x="817.5" y="588.1" fill="#16324A" font-size="16" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">АБС</text>
+  <text x="817.5" y="609.1" fill="#16324A" font-size="16" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">СМС со ставкой</text>
+  <rect x="925" y="548" width="215" height="90" rx="0" fill="#FFF2DB" stroke="#CEDAE3" />
+  <text x="1032.5" y="588.1" fill="#995015" font-size="16" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">Excel, почта, АБС</text>
+  <text x="1032.5" y="609.1" fill="#995015" font-size="16" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Расчёт и согласование</text>
+  <rect x="1140" y="548" width="215" height="90" rx="0" fill="#FFFFFF" stroke="#CEDAE3" />
+  <rect x="1355" y="548" width="215" height="90" rx="0" fill="#FFFFFF" stroke="#CEDAE3" />
+  <rect x="40" y="638" width="240" height="90" rx="0" fill="#F1F5F9" stroke="#CEDAE3" />
+  <text x="54" y="688.95" fill="#16324A" font-size="17" font-weight="bold" font-family="Arial, sans-serif" text-anchor="start">Бэк-офис кредитов</text>
+  <rect x="280" y="638" width="215" height="90" rx="0" fill="#FFFFFF" stroke="#CEDAE3" />
+  <rect x="495" y="638" width="215" height="90" rx="0" fill="#FFFFFF" stroke="#CEDAE3" />
+  <rect x="710" y="638" width="215" height="90" rx="0" fill="#FFFFFF" stroke="#CEDAE3" />
+  <rect x="925" y="638" width="215" height="90" rx="0" fill="#FFF2DB" stroke="#CEDAE3" />
+  <text x="1032.5" y="667.6" fill="#995015" font-size="16" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">Excel, почта, АБС</text>
+  <text x="1032.5" y="688.6" fill="#995015" font-size="16" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Базовые ставки</text>
+  <text x="1032.5" y="709.6" fill="#995015" font-size="16" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">и оценка риска</text>
+  <rect x="1140" y="638" width="215" height="90" rx="0" fill="#FFFFFF" stroke="#CEDAE3" />
+  <text x="1247.5" y="667.6" fill="#16324A" font-size="16" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">Кредитный конвейер</text>
+  <text x="1247.5" y="688.6" fill="#16324A" font-size="16" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Скоринг и БКИ</text>
+  <text x="1247.5" y="709.6" fill="#16324A" font-size="16" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Решение менеджера</text>
+  <rect x="1355" y="638" width="215" height="90" rx="0" fill="#FFFFFF" stroke="#CEDAE3" />
+  <text x="1462.5" y="667.6" fill="#16324A" font-size="16" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">Кредитный конвейер</text>
+  <text x="1462.5" y="688.6" fill="#16324A" font-size="16" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Связь договора</text>
+  <text x="1462.5" y="709.6" fill="#16324A" font-size="16" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">с платежами</text>
+  <rect x="40" y="728" width="240" height="90" rx="0" fill="#F1F5F9" stroke="#CEDAE3" />
+  <text x="54" y="768.45" fill="#16324A" font-size="17" font-weight="bold" font-family="Arial, sans-serif" text-anchor="start">Управление ИТ</text>
+  <text x="54" y="789.45" fill="#16324A" font-size="17" font-weight="bold" font-family="Arial, sans-serif" text-anchor="start">Сопровождение</text>
+  <rect x="280" y="728" width="215" height="90" rx="0" fill="#FFFFFF" stroke="#CEDAE3" />
+  <text x="387.5" y="778.6" fill="#16324A" font-size="16" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">АБС</text>
+  <rect x="495" y="728" width="215" height="90" rx="0" fill="#FFFFFF" stroke="#CEDAE3" />
+  <text x="602.5" y="768.1" fill="#16324A" font-size="16" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">Платформа подрядчика</text>
+  <text x="602.5" y="789.1" fill="#16324A" font-size="16" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">в ЦОД банка</text>
+  <rect x="710" y="728" width="215" height="90" rx="0" fill="#FFFFFF" stroke="#CEDAE3" />
+  <text x="817.5" y="768.1" fill="#16324A" font-size="16" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">СМС-шлюз</text>
+  <text x="817.5" y="789.1" fill="#16324A" font-size="16" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Телеком-оператор</text>
+  <rect x="925" y="728" width="215" height="90" rx="0" fill="#FFFFFF" stroke="#CEDAE3" />
+  <text x="1032.5" y="778.6" fill="#16324A" font-size="16" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">АБС</text>
+  <rect x="1140" y="728" width="215" height="90" rx="0" fill="#FFFFFF" stroke="#CEDAE3" />
+  <text x="1247.5" y="768.1" fill="#16324A" font-size="16" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">АБС, конвейер,</text>
+  <text x="1247.5" y="789.1" fill="#16324A" font-size="16" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">система скоринга</text>
+  <rect x="1355" y="728" width="215" height="90" rx="0" fill="#FFFFFF" stroke="#CEDAE3" />
+  <text x="1462.5" y="778.6" fill="#16324A" font-size="16" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">АБС, конвейер</text>
+  <rect x="40" y="818" width="240" height="90" rx="0" fill="#F1F5F9" stroke="#CEDAE3" />
+  <text x="54" y="858.45" fill="#16324A" font-size="17" font-weight="bold" font-family="Arial, sans-serif" text-anchor="start">Цифровая</text>
+  <text x="54" y="879.45" fill="#16324A" font-size="17" font-weight="bold" font-family="Arial, sans-serif" text-anchor="start">трансформация</text>
+  <rect x="280" y="818" width="215" height="90" rx="0" fill="#FFFFFF" stroke="#CEDAE3" />
+  <rect x="495" y="818" width="215" height="90" rx="0" fill="#FFFFFF" stroke="#CEDAE3" />
+  <rect x="710" y="818" width="215" height="90" rx="0" fill="#FFFFFF" stroke="#CEDAE3" />
+  <rect x="925" y="818" width="215" height="90" rx="0" fill="#FFFFFF" stroke="#CEDAE3" />
+  <rect x="1140" y="818" width="215" height="90" rx="0" fill="#FFFFFF" stroke="#CEDAE3" />
+  <rect x="1355" y="818" width="215" height="90" rx="0" fill="#FFFFFF" stroke="#CEDAE3" />
+  <text x="41" y="949.1" fill="#995015" font-size="16" font-weight="bold" font-family="Arial, sans-serif" text-anchor="start">Оранжевым выделены ручные расчёты и переписка. Команда трансформации планирует изменения, в обработке заявок она не участвует.</text>
+  <text x="41" y="991.95" fill="#496479" font-size="17" font-weight="normal" font-family="Arial, sans-serif" text-anchor="start">Сайт показывает рекламу. В интернет-банке можно провести платёж или открыть текущий счёт. Эти каналы пока не принимают заявки на вклады и кредиты.</text>
+  <text x="41" y="1012.95" fill="#496479" font-size="17" font-weight="normal" font-family="Arial, sans-serif" text-anchor="start">В строке ИТ указаны системы на сопровождении. Платформу кол-центра дорабатывает её поставщик, а партнёрский центр работает в своей системе.</text>
+</svg>

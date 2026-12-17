@@ -1,0 +1,146 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1700" height="1150" viewBox="0 0 1700 1150">
+  <title>Как клиент открывает вклад</title>
+  <rect width="1700" height="1150" fill="#FFFFFF" />
+  <text x="41" y="38.9" fill="#006F64" font-size="14" font-weight="bold" font-family="Arial, sans-serif" text-anchor="start">БАНК «СТАНДАРТ»    /    01     ИНТЕГРАЦИИ СЕГОДНЯ                                          1 / 2</text>
+  <text x="41" y="79.5" fill="#16324A" font-size="30" font-weight="bold" font-family="Arial, sans-serif" text-anchor="start">Как клиент открывает вклад</text>
+  <text x="41" y="111.95" fill="#496479" font-size="17" font-weight="normal" font-family="Arial, sans-serif" text-anchor="start">Синий пунктир — доступ к базе, оранжевый — разговор, письмо или файл. Если клиент пришёл без звонка, отделение запрашивает ставку по почте.</text>
+  <rect x="40" y="150" width="270" height="108" rx="9" fill="#16324A" stroke="#16324A" />
+  <text x="175.0" y="187.4" fill="#CCE0F1" font-size="14" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Подразделение</text>
+  <text x="175.0" y="212.3" fill="#FFFFFF" font-size="18" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">Партнёрский центр</text>
+  <text x="175.0" y="232.75" fill="#FFFFFF" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Работает по скриптам банка</text>
+  <rect x="40" y="366" width="270" height="108" rx="9" fill="#F0F2F5" stroke="#A8B4C0" />
+  <text x="175.0" y="403.4" fill="#53677A" font-size="14" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Внешняя система</text>
+  <text x="175.0" y="428.3" fill="#2F4559" font-size="18" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">Система партнёра</text>
+  <text x="175.0" y="448.75" fill="#2F4559" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Вне банка, без доступа к АБС</text>
+  <rect x="490" y="150" width="270" height="108" rx="9" fill="#16324A" stroke="#16324A" />
+  <text x="625.0" y="187.4" fill="#CCE0F1" font-size="14" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Человек</text>
+  <text x="625.0" y="212.3" fill="#FFFFFF" font-size="18" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">Оператор банка</text>
+  <text x="625.0" y="232.75" fill="#FFFFFF" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Консультирует по телефону</text>
+  <rect x="940" y="150" width="270" height="108" rx="9" fill="#16324A" stroke="#16324A" />
+  <text x="1075.0" y="187.4" fill="#CCE0F1" font-size="14" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Человек</text>
+  <text x="1075.0" y="212.3" fill="#FFFFFF" font-size="18" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">Клиент</text>
+  <text x="1075.0" y="232.75" fill="#FFFFFF" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Приходит подписать договор</text>
+  <rect x="1390" y="150" width="270" height="108" rx="9" fill="#16324A" stroke="#16324A" />
+  <text x="1525.0" y="187.4" fill="#CCE0F1" font-size="14" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Человек</text>
+  <text x="1525.0" y="212.3" fill="#FFFFFF" font-size="18" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">Фронт-офис</text>
+  <text x="1525.0" y="232.75" fill="#FFFFFF" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Открывает вклад в АБС</text>
+  <rect x="490" y="366" width="270" height="108" rx="9" fill="#E4EFFC" stroke="#8AB2DC" />
+  <text x="625.0" y="403.4" fill="#205992" font-size="14" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Система</text>
+  <text x="625.0" y="428.3" fill="#133D6C" font-size="18" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">Система кол-центра</text>
+  <text x="625.0" y="448.75" fill="#133D6C" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">React, Spring Boot, PostgreSQL</text>
+  <rect x="940" y="366" width="270" height="108" rx="9" fill="#E4EFFC" stroke="#8AB2DC" />
+  <text x="1075.0" y="393.9" fill="#205992" font-size="14" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Система</text>
+  <text x="1075.0" y="418.8" fill="#133D6C" font-size="18" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">АБС</text>
+  <text x="1075.0" y="439.25" fill="#133D6C" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Delphi, Oracle, PL/SQL</text>
+  <text x="1075.0" y="458.25" fill="#133D6C" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Ставка, вклад и документы</text>
+  <rect x="1390" y="366" width="270" height="108" rx="9" fill="#16324A" stroke="#16324A" />
+  <text x="1525.0" y="403.4" fill="#CCE0F1" font-size="14" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Человек</text>
+  <text x="1525.0" y="428.3" fill="#FFFFFF" font-size="18" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">Бэк-офис депозитов</text>
+  <text x="1525.0" y="448.75" fill="#FFFFFF" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Подбирает ставку клиенту</text>
+  <rect x="940" y="582" width="270" height="108" rx="9" fill="#E4EFFC" stroke="#8AB2DC" />
+  <text x="1075.0" y="619.4" fill="#205992" font-size="14" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Система</text>
+  <text x="1075.0" y="644.3" fill="#133D6C" font-size="18" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">СМС-шлюз</text>
+  <text x="1075.0" y="664.75" fill="#133D6C" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Банк передаёт текст оператору</text>
+  <rect x="490" y="582" width="270" height="108" rx="9" fill="#F0F2F5" stroke="#A8B4C0" />
+  <text x="625.0" y="619.4" fill="#53677A" font-size="14" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Внешняя система</text>
+  <text x="625.0" y="644.3" fill="#2F4559" font-size="18" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">Телеком-оператор</text>
+  <text x="625.0" y="664.75" fill="#2F4559" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Доставляет СМС клиенту</text>
+  <rect x="1390" y="582" width="270" height="108" rx="9" fill="#FFF2DB" stroke="#DDA769" />
+  <text x="1525.0" y="619.4" fill="#995015" font-size="14" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Ручная операция</text>
+  <text x="1525.0" y="644.3" fill="#783A08" font-size="18" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">Excel и почта</text>
+  <text x="1525.0" y="664.75" fill="#783A08" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Расчёт индивидуальной ставки</text>
+  <rect x="1390" y="798" width="270" height="108" rx="9" fill="#16324A" stroke="#16324A" />
+  <text x="1525.0" y="835.4" fill="#CCE0F1" font-size="14" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Человек</text>
+  <text x="1525.0" y="860.3" fill="#FFFFFF" font-size="18" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">Бэк-офис кредитов</text>
+  <text x="1525.0" y="880.75" fill="#FFFFFF" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Считает базовые ставки в Excel</text>
+  <rect x="940" y="798" width="270" height="108" rx="9" fill="#E4EFFC" stroke="#8AB2DC" />
+  <text x="1075.0" y="825.9" fill="#205992" font-size="14" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Система</text>
+  <text x="1075.0" y="850.8" fill="#133D6C" font-size="18" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">АБС · раздел кредитов</text>
+  <text x="1075.0" y="871.25" fill="#133D6C" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Доступ к оценке риска</text>
+  <text x="1075.0" y="890.25" fill="#133D6C" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">есть у кредитного отдела</text>
+  <rect x="40" y="798" width="270" height="108" rx="9" fill="#E4EFFC" stroke="#8AB2DC" />
+  <text x="175.0" y="825.9" fill="#205992" font-size="14" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Система</text>
+  <text x="175.0" y="850.8" fill="#133D6C" font-size="18" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">Сайт</text>
+  <text x="175.0" y="871.25" fill="#133D6C" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">PHP, React</text>
+  <text x="175.0" y="890.25" fill="#133D6C" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Только реклама продуктов</text>
+  <rect x="490" y="798" width="270" height="108" rx="9" fill="#E4EFFC" stroke="#8AB2DC" />
+  <text x="625.0" y="825.9" fill="#205992" font-size="14" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Система</text>
+  <text x="625.0" y="850.8" fill="#133D6C" font-size="18" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">Интернет-банк</text>
+  <text x="625.0" y="871.25" fill="#133D6C" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">.NET Framework 4.5, MS SQL</text>
+  <text x="625.0" y="890.25" fill="#133D6C" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Платежи и текущие счета</text>
+  <polyline points="175.0,258 175.0,366" stroke="#496479" fill="none" stroke-width="1.7" />
+  <polygon points="175.0,366 170.5,356.0 179.5,356.0" fill="#496479" />
+  <rect x="122.0" y="300.5" width="106" height="23" rx="3" fill="#FFFFFF" stroke="none" />
+  <text x="175.0" y="317.25" fill="#496479" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Ведёт звонок</text>
+  <polyline points="940,204.0 760,204.0" stroke="#995015" fill="none" stroke-width="1.7" stroke-dasharray="7 5" />
+  <polygon points="760,204.0 770.0,199.5 770.0,208.5" fill="#995015" />
+  <rect x="783.5" y="192.5" width="133" height="23" rx="3" fill="#FFFFFF" stroke="none" />
+  <text x="850.0" y="209.25" fill="#995015" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Звонит до визита</text>
+  <polyline points="625.0,258 625.0,366" stroke="#496479" fill="none" stroke-width="1.7" />
+  <polygon points="625.0,366 620.5,356.0 629.5,356.0" fill="#496479" />
+  <rect x="553.0" y="300.5" width="144" height="23" rx="3" fill="#FFFFFF" stroke="none" />
+  <text x="625.0" y="317.25" fill="#496479" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Вносит обращение</text>
+  <polyline points="760,420.0 940,420.0" stroke="#496479" fill="none" stroke-width="1.7" />
+  <polygon points="940,420.0 930.0,424.5 930.0,415.5" fill="#496479" />
+  <rect x="789.0" y="408.5" width="62" height="23" rx="3" fill="#FFFFFF" stroke="none" />
+  <text x="820.0" y="425.25" fill="#496479" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Заявка</text>
+  <polyline points="1210,204.0 1390,204.0" stroke="#995015" fill="none" stroke-width="1.7" stroke-dasharray="7 5" />
+  <polygon points="1390,204.0 1380.0,208.5 1380.0,199.5" fill="#995015" />
+  <rect x="1236.5" y="192.5" width="127" height="23" rx="3" fill="#FFFFFF" stroke="none" />
+  <text x="1300.0" y="209.25" fill="#995015" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Визит и подпись</text>
+  <polyline points="1565.5,258 1565.5,366" stroke="#995015" fill="none" stroke-width="1.7" stroke-dasharray="7 5" />
+  <polygon points="1565.5,366 1561.0,356.0 1570.0,356.0" fill="#995015" />
+  <polygon points="1565.5,258 1570.0,268.0 1561.0,268.0" fill="#995015" />
+  <rect x="1502.0" y="291.0" width="127" height="42" rx="3" fill="#FFFFFF" stroke="none" />
+  <text x="1565.5" y="307.75" fill="#995015" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Запрос ставки</text>
+  <text x="1565.5" y="326.75" fill="#995015" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">и ответ по почте</text>
+  <polyline points="1438.6,258 1438.6,293 1169.5,293 1169.5,366" stroke="#496479" fill="none" stroke-width="1.7" />
+  <polygon points="1169.5,366 1165.0,356.0 1174.0,356.0" fill="#496479" />
+  <rect x="1247.5" y="281.5" width="115" height="23" rx="3" fill="#FFFFFF" stroke="none" />
+  <text x="1305.0" y="298.25" fill="#496479" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Вклад и сканы</text>
+  <polyline points="1390,420.0 1210,420.0" stroke="#496479" fill="none" stroke-width="1.7" />
+  <polygon points="1210,420.0 1220.0,415.5 1220.0,424.5" fill="#496479" />
+  <rect x="1230.0" y="399.0" width="140" height="42" rx="3" fill="#FFFFFF" stroke="none" />
+  <text x="1300.0" y="415.75" fill="#496479" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Берёт обращение,</text>
+  <text x="1300.0" y="434.75" fill="#496479" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">вносит ставку</text>
+  <polyline points="1075.0,474 1075.0,582" stroke="#496479" fill="none" stroke-width="1.7" />
+  <polygon points="1075.0,582 1070.5,572.0 1079.5,572.0" fill="#496479" />
+  <rect x="990.5" y="507.0" width="169" height="42" rx="3" fill="#FFFFFF" stroke="none" />
+  <text x="1075.0" y="523.75" fill="#496479" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Ставка и приглашение</text>
+  <text x="1075.0" y="542.75" fill="#496479" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">в отделение</text>
+  <polyline points="940,636.0 760,636.0" stroke="#496479" fill="none" stroke-width="1.7" />
+  <polygon points="760,636.0 770.0,631.5 770.0,640.5" fill="#496479" />
+  <rect x="825.5" y="624.5" width="49" height="23" rx="3" fill="#FFFFFF" stroke="none" />
+  <text x="850.0" y="641.25" fill="#496479" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">СМС</text>
+  <polyline points="733.0,582 733,533 895,533 895,305 977.8,305 977.8,258" stroke="#496479" fill="none" stroke-width="1.7" />
+  <polygon points="977.8,258 982.3,268.0 973.3,268.0" fill="#496479" />
+  <rect x="841.0" y="321.5" width="108" height="23" rx="3" fill="#FFFFFF" stroke="none" />
+  <text x="895.0" y="338.25" fill="#496479" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">СМС клиенту</text>
+  <polyline points="1525.0,474 1525.0,582" stroke="#995015" fill="none" stroke-width="1.7" stroke-dasharray="7 5" />
+  <polygon points="1525.0,582 1520.5,572.0 1529.5,572.0" fill="#995015" />
+  <polygon points="1525.0,474 1529.5,484.0 1520.5,484.0" fill="#995015" />
+  <rect x="1466.5" y="516.5" width="117" height="23" rx="3" fill="#FFFFFF" stroke="none" />
+  <text x="1525.0" y="533.25" fill="#995015" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Подбор ставки</text>
+  <polyline points="1525.0,798 1525.0,690" stroke="#995015" fill="none" stroke-width="1.7" stroke-dasharray="7 5" />
+  <polygon points="1525.0,690 1529.5,700.0 1520.5,700.0" fill="#995015" />
+  <polygon points="1525.0,798 1520.5,788.0 1529.5,788.0" fill="#995015" />
+  <rect x="1411.0" y="723.0" width="228" height="42" rx="3" fill="#FFFFFF" stroke="none" />
+  <text x="1525.0" y="739.75" fill="#995015" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">По почте ежедневно — ставки,</text>
+  <text x="1525.0" y="758.75" fill="#995015" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">по запросу — данные о риске</text>
+  <polyline points="1390,852.0 1210,852.0" stroke="#496479" fill="none" stroke-width="1.7" />
+  <polygon points="1210,852.0 1220.0,847.5 1220.0,856.5" fill="#496479" />
+  <rect x="1243.5" y="840.5" width="113" height="23" rx="3" fill="#FFFFFF" stroke="none" />
+  <text x="1300.0" y="857.25" fill="#496479" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Уточняет риск</text>
+  <polyline points="490,852.0 404,852 404,512 910,512 910,447 940,447.0" stroke="#496479" fill="none" stroke-width="1.7" stroke-dasharray="7 5" />
+  <polygon points="940,447.0 930.0,451.5 930.0,442.5" fill="#496479" />
+  <rect x="526.5" y="500.5" width="157" height="23" rx="3" fill="#FFFFFF" stroke="none" />
+  <text x="605.0" y="517.25" fill="#496479" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Напрямую в БД АБС</text>
+  <rect x="40" y="585" width="270" height="100" rx="0" fill="#F1F5F9" stroke="none" />
+  <text x="54" y="620.6" fill="#496479" font-size="16" font-weight="normal" font-family="Arial, sans-serif" text-anchor="start">У партнёра есть скрипты,</text>
+  <text x="54" y="640.6" fill="#496479" font-size="16" font-weight="normal" font-family="Arial, sans-serif" text-anchor="start">но нет потока актуальных</text>
+  <text x="54" y="660.6" fill="#496479" font-size="16" font-weight="normal" font-family="Arial, sans-serif" text-anchor="start">ставок из банка.</text>
+  <rect x="40" y="1005" width="1620" height="36" rx="0" fill="#F1F5F9" stroke="none" />
+  <text x="54" y="1028.95" fill="#16324A" font-size="17" font-weight="bold" font-family="Arial, sans-serif" text-anchor="start">Обычно клиент ждёт около 20 минут. Со специальной ставкой ожидание доходит до часа.</text>
+  <rect x="40" y="1041" width="1620" height="42" rx="0" fill="#F1F5F9" stroke="none" />
+  <text x="54" y="1067.6" fill="#496479" font-size="16" font-weight="normal" font-family="Arial, sans-serif" text-anchor="start">Даже при предварительном звонке открыть вклад можно только в офисе. Два блока АБС обозначают разные рабочие места одной системы.</text>
+</svg>

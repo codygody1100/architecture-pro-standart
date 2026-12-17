@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="970" viewBox="0 0 1600 970">
+  <title>Как банк выдаёт кредит</title>
+  <rect width="1600" height="970" fill="#FFFFFF" />
+  <text x="41" y="38.9" fill="#006F64" font-size="14" font-weight="bold" font-family="Arial, sans-serif" text-anchor="start">БАНК «СТАНДАРТ»    /    01     ИНТЕГРАЦИИ СЕГОДНЯ                                          2 / 2</text>
+  <text x="41" y="79.5" fill="#16324A" font-size="30" font-weight="bold" font-family="Arial, sans-serif" text-anchor="start">Как банк выдаёт кредит</text>
+  <text x="41" y="111.95" fill="#496479" font-size="17" font-weight="normal" font-family="Arial, sans-serif" text-anchor="start">Пунктиром показан суточный обмен через базы данных. Запрос в БКИ выполняется при каждом скоринге в режиме онлайн.</text>
+  <rect x="40" y="165" width="260" height="118" rx="9" fill="#16324A" stroke="#16324A" />
+  <text x="170.0" y="207.4" fill="#CCE0F1" font-size="14" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Человек</text>
+  <text x="170.0" y="232.3" fill="#FFFFFF" font-size="18" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">Клиент</text>
+  <text x="170.0" y="252.75" fill="#FFFFFF" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Обращается в отделение</text>
+  <rect x="460" y="165" width="260" height="118" rx="9" fill="#16324A" stroke="#16324A" />
+  <text x="590.0" y="207.4" fill="#CCE0F1" font-size="14" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Человек</text>
+  <text x="590.0" y="232.3" fill="#FFFFFF" font-size="18" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">Фронт-офис</text>
+  <text x="590.0" y="252.75" fill="#FFFFFF" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Принимает заявку</text>
+  <rect x="460" y="409" width="260" height="118" rx="9" fill="#E4EFFC" stroke="#8AB2DC" />
+  <text x="590.0" y="441.9" fill="#205992" font-size="14" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Система</text>
+  <text x="590.0" y="466.8" fill="#133D6C" font-size="18" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">АБС</text>
+  <text x="590.0" y="487.25" fill="#133D6C" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Delphi, Oracle</text>
+  <text x="590.0" y="506.25" fill="#133D6C" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Учитывает заявки и платежи</text>
+  <rect x="880" y="409" width="260" height="118" rx="9" fill="#E4EFFC" stroke="#8AB2DC" />
+  <text x="1010.0" y="441.9" fill="#205992" font-size="14" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Система</text>
+  <text x="1010.0" y="466.8" fill="#133D6C" font-size="18" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">Кредитный конвейер</text>
+  <text x="1010.0" y="487.25" fill="#133D6C" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Camunda, Oracle</text>
+  <text x="1010.0" y="506.25" fill="#133D6C" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Ведёт дело и хранит решение</text>
+  <rect x="880" y="165" width="260" height="118" rx="9" fill="#16324A" stroke="#16324A" />
+  <text x="1010.0" y="197.9" fill="#CCE0F1" font-size="14" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Человек</text>
+  <text x="1010.0" y="222.8" fill="#FFFFFF" font-size="18" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">Менеджер по кредитам</text>
+  <text x="1010.0" y="243.25" fill="#FFFFFF" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Учитывает оценку и параметры</text>
+  <text x="1010.0" y="262.25" fill="#FFFFFF" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">заявки, принимает решение</text>
+  <rect x="880" y="653" width="260" height="118" rx="9" fill="#E4EFFC" stroke="#8AB2DC" />
+  <text x="1010.0" y="685.9" fill="#205992" font-size="14" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Система</text>
+  <text x="1010.0" y="710.8" fill="#133D6C" font-size="18" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">Система скоринга</text>
+  <text x="1010.0" y="731.25" fill="#133D6C" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Python, Flask, PostgreSQL</text>
+  <text x="1010.0" y="750.25" fill="#133D6C" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Модель рассчитывает рейтинг</text>
+  <rect x="1300" y="653" width="260" height="118" rx="9" fill="#F0F2F5" stroke="#A8B4C0" />
+  <text x="1430.0" y="695.4" fill="#53677A" font-size="14" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Внешняя система</text>
+  <text x="1430.0" y="720.3" fill="#2F4559" font-size="18" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">БКИ</text>
+  <text x="1430.0" y="740.75" fill="#2F4559" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Бюро кредитных историй</text>
+  <rect x="40" y="409" width="260" height="118" rx="9" fill="#E4EFFC" stroke="#8AB2DC" />
+  <text x="170.0" y="441.9" fill="#205992" font-size="14" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Система</text>
+  <text x="170.0" y="466.8" fill="#133D6C" font-size="18" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">АБС · счёт клиента</text>
+  <text x="170.0" y="487.25" fill="#133D6C" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Проводка после получения</text>
+  <text x="170.0" y="506.25" fill="#133D6C" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">финального статуса</text>
+  <polyline points="300,224.0 460,224.0" stroke="#496479" fill="none" stroke-width="1.7" />
+  <polygon points="460,224.0 450.0,228.5 450.0,219.5" fill="#496479" />
+  <rect x="353.0" y="212.5" width="54" height="23" rx="3" fill="#FFFFFF" stroke="none" />
+  <text x="380.0" y="229.25" fill="#496479" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Визит</text>
+  <polyline points="590.0,283 590.0,409" stroke="#496479" fill="none" stroke-width="1.7" />
+  <polygon points="590.0,409 585.5,399.0 594.5,399.0" fill="#496479" />
+  <rect x="514.5" y="334.5" width="151" height="23" rx="3" fill="#FFFFFF" stroke="none" />
+  <text x="590.0" y="351.25" fill="#496479" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Регистрация заявки</text>
+  <polyline points="720,438.5 880,438.5" stroke="#496479" fill="none" stroke-width="1.7" stroke-dasharray="7 5" />
+  <polygon points="880,438.5 870.0,443.0 870.0,434.0" fill="#496479" />
+  <rect x="769.0" y="427.0" width="62" height="23" rx="3" fill="#FFFFFF" stroke="none" />
+  <text x="800.0" y="443.75" fill="#496479" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Заявки</text>
+  <polyline points="880,497.5 720,497.5" stroke="#496479" fill="none" stroke-width="1.7" stroke-dasharray="7 5" />
+  <polygon points="720,497.5 730.0,493.0 730.0,502.0" fill="#496479" />
+  <rect x="748.5" y="476.5" width="103" height="42" rx="3" fill="#FFFFFF" stroke="none" />
+  <text x="800.0" y="493.25" fill="#496479" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Одобренные</text>
+  <text x="800.0" y="512.25" fill="#496479" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">заявки</text>
+  <polyline points="460,468.0 300,468.0" stroke="#496479" fill="none" stroke-width="1.7" />
+  <polygon points="300,468.0 310.0,463.5 310.0,472.5" fill="#496479" />
+  <rect x="332.0" y="456.5" width="96" height="23" rx="3" fill="#FFFFFF" stroke="none" />
+  <text x="380.0" y="473.25" fill="#496479" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Зачисление</text>
+  <polyline points="1010.0,283 1010.0,409" stroke="#496479" fill="none" stroke-width="1.7" />
+  <polygon points="1010.0,409 1005.5,399.0 1014.5,399.0" fill="#496479" />
+  <polygon points="1010.0,283 1014.5,293.0 1005.5,293.0" fill="#496479" />
+  <rect x="915.5" y="334.5" width="189" height="23" rx="3" fill="#FFFFFF" stroke="none" />
+  <text x="1010.0" y="351.25" fill="#496479" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Рассмотрение и решение</text>
+  <polyline points="1067.2,527 1067.2,653" stroke="#496479" fill="none" stroke-width="1.7" />
+  <polygon points="1067.2,653 1062.7,643.0 1071.7,643.0" fill="#496479" />
+  <polygon points="1067.2,527 1071.7,537.0 1062.7,537.0" fill="#496479" />
+  <rect x="1051.5" y="570.0" width="131" height="42" rx="3" fill="#FFFFFF" stroke="none" />
+  <text x="1117.0" y="586.75" fill="#496479" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Запрос оценки</text>
+  <text x="1117.0" y="605.75" fill="#496479" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">и рейтинг · REST</text>
+  <polyline points="942.4,527 942.4,653" stroke="#496479" fill="none" stroke-width="1.7" stroke-dasharray="7 5" />
+  <polygon points="942.4,653 937.9,643.0 946.9,643.0" fill="#496479" />
+  <rect x="809.5" y="570.0" width="137" height="42" rx="3" fill="#FFFFFF" stroke="none" />
+  <text x="878.0" y="586.75" fill="#496479" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Номера платежей</text>
+  <text x="878.0" y="605.75" fill="#496479" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">по договорам</text>
+  <polyline points="590.0,527 590,712 880,712.0" stroke="#496479" fill="none" stroke-width="1.7" stroke-dasharray="7 5" />
+  <polygon points="880,712.0 870.0,716.5 870.0,707.5" fill="#496479" />
+  <rect x="684.0" y="691.0" width="134" height="42" rx="3" fill="#FFFFFF" stroke="none" />
+  <text x="751.0" y="707.75" fill="#496479" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Данные клиентов</text>
+  <text x="751.0" y="726.75" fill="#496479" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">и платежи</text>
+  <polyline points="1140,712.0 1300,712.0" stroke="#496479" fill="none" stroke-width="1.7" />
+  <polygon points="1300,712.0 1290.0,716.5 1290.0,707.5" fill="#496479" />
+  <polygon points="1140,712.0 1150.0,707.5 1150.0,716.5" fill="#496479" />
+  <rect x="1157.5" y="700.5" width="125" height="23" rx="3" fill="#FFFFFF" stroke="none" />
+  <text x="1220.0" y="717.25" fill="#496479" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">История · REST</text>
+  <rect x="1300" y="404" width="260" height="125" rx="0" fill="#F1F5F9" stroke="none" />
+  <text x="1314" y="443.25" fill="#496479" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="start">Внутренняя история может</text>
+  <text x="1314" y="462.25" fill="#496479" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="start">отставать на сутки. Только</text>
+  <text x="1314" y="481.25" fill="#496479" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="start">ответ БКИ приходит в момент</text>
+  <text x="1314" y="500.25" fill="#496479" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="start">расчёта рейтинга.</text>
+  <rect x="40" y="830" width="1520" height="36" rx="0" fill="#F1F5F9" stroke="none" />
+  <text x="54" y="853.95" fill="#16324A" font-size="17" font-weight="bold" font-family="Arial, sans-serif" text-anchor="start">Решение и зачисление происходят в разное время.</text>
+  <rect x="40" y="866" width="1520" height="42" rx="0" fill="#F1F5F9" stroke="none" />
+  <text x="54" y="892.6" fill="#496479" font-size="16" font-weight="normal" font-family="Arial, sans-serif" text-anchor="start">Заявка, которую оформили сразу после выгрузки, останется в АБС до следующего обмена. После одобрения деньги также зачислят только после выгрузки.</text>
+</svg>
