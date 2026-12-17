@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1700" height="770" viewBox="0 0 1700 770">
+  <title>Ставки для консультаций по телефону</title>
+  <rect width="1700" height="770" fill="#FFFFFF" />
+  <text x="41" y="38.9" fill="#006F64" font-size="14" font-weight="bold" font-family="Arial, sans-serif" text-anchor="start">БАНК «СТАНДАРТ»    /    04     КОЛ-ЦЕНТРЫ                                      C4   •   1     КОНТЕКСТ</text>
+  <text x="41" y="79.5" fill="#16324A" font-size="30" font-weight="bold" font-family="Arial, sans-serif" text-anchor="start">Ставки для консультаций по телефону</text>
+  <text x="41" y="111.95" fill="#496479" font-size="17" font-weight="normal" font-family="Arial, sans-serif" text-anchor="start">Оба оператора видят одну версию общих условий. За публикацию отвечает депозитный отдел. Партнёр работает в собственной системе.</text>
+  <rect x="40" y="168" width="270" height="118" rx="9" fill="#16324A" stroke="#16324A" />
+  <text x="175.0" y="200.9" fill="#CCE0F1" font-size="14" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Человек</text>
+  <text x="175.0" y="225.8" fill="#FFFFFF" font-size="18" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">Оператор банка</text>
+  <text x="175.0" y="246.25" fill="#FFFFFF" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Подбирает ставку по сроку,</text>
+  <text x="175.0" y="265.25" fill="#FFFFFF" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">сумме и валюте</text>
+  <rect x="490" y="168" width="270" height="118" rx="9" fill="#E4EFFC" stroke="#8AB2DC" />
+  <text x="625.0" y="200.9" fill="#205992" font-size="14" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Система</text>
+  <text x="625.0" y="225.8" fill="#133D6C" font-size="18" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">Система кол-центра</text>
+  <text x="625.0" y="246.25" fill="#133D6C" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Показывает условия в карточке</text>
+  <text x="625.0" y="265.25" fill="#133D6C" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">звонка и время обновления</text>
+  <rect x="940" y="168" width="270" height="118" rx="9" fill="#205992" stroke="#205992" />
+  <text x="1075.0" y="200.9" fill="#D6EAFB" font-size="14" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Система</text>
+  <text x="1075.0" y="225.8" fill="#FFFFFF" font-size="18" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">Сервис вкладов</text>
+  <text x="1075.0" y="246.25" fill="#FFFFFF" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Готовит публичный справочник</text>
+  <text x="1075.0" y="265.25" fill="#FFFFFF" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">для двух кол-центров</text>
+  <rect x="1390" y="168" width="270" height="118" rx="9" fill="#E4EFFC" stroke="#8AB2DC" />
+  <text x="1525.0" y="200.9" fill="#205992" font-size="14" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Система</text>
+  <text x="1525.0" y="225.8" fill="#133D6C" font-size="18" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">АБС</text>
+  <text x="1525.0" y="246.25" fill="#133D6C" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Хранит утверждённые версии</text>
+  <text x="1525.0" y="265.25" fill="#133D6C" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">условий по вкладам</text>
+  <rect x="40" y="408" width="270" height="118" rx="9" fill="#16324A" stroke="#16324A" />
+  <text x="175.0" y="440.9" fill="#CCE0F1" font-size="14" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Человек</text>
+  <text x="175.0" y="465.8" fill="#FFFFFF" font-size="18" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">Оператор партнёра</text>
+  <text x="175.0" y="486.25" fill="#FFFFFF" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Консультирует по скрипту</text>
+  <text x="175.0" y="505.25" fill="#FFFFFF" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">и актуальному справочнику</text>
+  <rect x="490" y="408" width="270" height="118" rx="9" fill="#F0F2F5" stroke="#A8B4C0" />
+  <text x="625.0" y="440.9" fill="#53677A" font-size="14" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Внешняя система</text>
+  <text x="625.0" y="465.8" fill="#2F4559" font-size="18" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">Система партнёра</text>
+  <text x="625.0" y="486.25" fill="#2F4559" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Проверяет и загружает файл</text>
+  <text x="625.0" y="505.25" fill="#2F4559" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">в свой справочник</text>
+  <rect x="940" y="408" width="270" height="118" rx="9" fill="#E4EFFC" stroke="#8AB2DC" />
+  <text x="1075.0" y="440.9" fill="#205992" font-size="14" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Система</text>
+  <text x="1075.0" y="465.8" fill="#133D6C" font-size="18" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">Файловый обмен банка</text>
+  <text x="1075.0" y="486.25" fill="#133D6C" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Отдельный каталог для файлов</text>
+  <text x="1075.0" y="505.25" fill="#133D6C" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">ставок и квитанций</text>
+  <rect x="1390" y="408" width="270" height="118" rx="9" fill="#16324A" stroke="#16324A" />
+  <text x="1525.0" y="440.9" fill="#CCE0F1" font-size="14" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Подразделение</text>
+  <text x="1525.0" y="465.8" fill="#FFFFFF" font-size="18" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">Бэк-офисы банка</text>
+  <text x="1525.0" y="486.25" fill="#FFFFFF" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Кредитный отдел считает ставку,</text>
+  <text x="1525.0" y="505.25" fill="#FFFFFF" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">депозитный публикует её</text>
+  <polyline points="310,227.0 490,227.0" stroke="#496479" fill="none" stroke-width="1.7" />
+  <polygon points="490,227.0 480.0,231.5 480.0,222.5" fill="#496479" />
+  <rect x="347.0" y="215.5" width="106" height="23" rx="3" fill="#FFFFFF" stroke="none" />
+  <text x="400.0" y="232.25" fill="#496479" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Поиск ставки</text>
+  <polyline points="760,227.0 940,227.0" stroke="#496479" fill="none" stroke-width="1.7" />
+  <polygon points="940,227.0 930.0,231.5 930.0,222.5" fill="#496479" />
+  <polygon points="760,227.0 770.0,222.5 770.0,231.5" fill="#496479" />
+  <rect x="791.5" y="206.0" width="117" height="42" rx="3" fill="#FFFFFF" stroke="none" />
+  <text x="850.0" y="222.75" fill="#496479" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Запрос и ответ</text>
+  <text x="850.0" y="241.75" fill="#496479" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">HTTPS</text>
+  <polyline points="1390,227.0 1210,227.0" stroke="#496479" fill="none" stroke-width="1.7" />
+  <polygon points="1210,227.0 1220.0,222.5 1220.0,231.5" fill="#496479" />
+  <rect x="1245.5" y="206.0" width="109" height="42" rx="3" fill="#FFFFFF" stroke="none" />
+  <text x="1300.0" y="222.75" fill="#496479" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Новая версия</text>
+  <text x="1300.0" y="241.75" fill="#496479" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">условий</text>
+  <polyline points="1525.0,408 1525.0,286" stroke="#496479" fill="none" stroke-width="1.7" />
+  <polygon points="1525.0,286 1529.5,296.0 1520.5,296.0" fill="#496479" />
+  <rect x="1444.5" y="335.5" width="161" height="23" rx="3" fill="#FFFFFF" stroke="none" />
+  <text x="1525.0" y="352.25" fill="#496479" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Расчёт и публикация</text>
+  <polyline points="1075.0,286 1075.0,408" stroke="#496479" fill="none" stroke-width="1.7" />
+  <polygon points="1075.0,408 1070.5,398.0 1079.5,398.0" fill="#496479" />
+  <polygon points="1075.0,286 1079.5,296.0 1070.5,296.0" fill="#496479" />
+  <rect x="983.5" y="335.5" width="183" height="23" rx="3" fill="#FFFFFF" stroke="none" />
+  <text x="1075.0" y="352.25" fill="#496479" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">CSV и квитанция · SFTP</text>
+  <polyline points="940,467.0 760,467.0" stroke="#496479" fill="none" stroke-width="1.7" />
+  <polygon points="760,467.0 770.0,462.5 770.0,471.5" fill="#496479" />
+  <polygon points="940,467.0 930.0,471.5 930.0,462.5" fill="#496479" />
+  <rect x="781.5" y="446.0" width="137" height="42" rx="3" fill="#FFFFFF" stroke="none" />
+  <text x="850.0" y="462.75" fill="#496479" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Файл и квитанция</text>
+  <text x="850.0" y="481.75" fill="#496479" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">SFTP</text>
+  <polyline points="310,467.0 490,467.0" stroke="#496479" fill="none" stroke-width="1.7" />
+  <polygon points="490,467.0 480.0,471.5 480.0,462.5" fill="#496479" />
+  <rect x="347.0" y="455.5" width="106" height="23" rx="3" fill="#FFFFFF" stroke="none" />
+  <text x="400.0" y="472.25" fill="#496479" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Поиск ставки</text>
+  <rect x="40" y="614" width="1620" height="36" rx="0" fill="#F1F5F9" stroke="none" />
+  <text x="54" y="637.95" fill="#16324A" font-size="17" font-weight="bold" font-family="Arial, sans-serif" text-anchor="start">Если клиент просит индивидуальные условия</text>
+  <rect x="40" y="650" width="1620" height="42" rx="0" fill="#F1F5F9" stroke="none" />
+  <text x="54" y="676.6" fill="#496479" font-size="16" font-weight="normal" font-family="Arial, sans-serif" text-anchor="start">Партнёр направляет его в банк. Оператор банка может зарегистрировать обращение в АБС по существующему процессу.</text>
+</svg>

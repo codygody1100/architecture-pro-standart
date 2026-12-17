@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1820" height="1030" viewBox="0 0 1820 1030">
+  <title>Заявка на вклад или накопительный счёт</title>
+  <rect width="1820" height="1030" fill="#FFFFFF" />
+  <text x="41" y="38.9" fill="#006F64" font-size="14" font-weight="bold" font-family="Arial, sans-serif" text-anchor="start">БАНК «СТАНДАРТ»    /    03     ДЕПОЗИТЫ                                      C4   •   1     КОНТЕКСТ</text>
+  <text x="41" y="79.5" fill="#16324A" font-size="30" font-weight="bold" font-family="Arial, sans-serif" text-anchor="start">Заявка на вклад или накопительный счёт</text>
+  <text x="41" y="111.95" fill="#496479" font-size="17" font-weight="normal" font-family="Arial, sans-serif" text-anchor="start">В центре схемы — сервис вкладов. Для нового клиента процесс начинается с консультации, для действующего — с выбора счёта в интернет-банке.</text>
+  <rect x="110" y="190" width="250" height="108" rx="9" fill="#16324A" stroke="#16324A" />
+  <text x="235.0" y="227.4" fill="#CCE0F1" font-size="14" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Человек</text>
+  <text x="235.0" y="252.3" fill="#FFFFFF" font-size="18" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">Новый клиент</text>
+  <text x="235.0" y="272.75" fill="#FFFFFF" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Оставляет телефон и ФИО</text>
+  <rect x="490" y="190" width="270" height="108" rx="9" fill="#E4EFFC" stroke="#8AB2DC" />
+  <text x="625.0" y="217.9" fill="#205992" font-size="14" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Система</text>
+  <text x="625.0" y="242.8" fill="#133D6C" font-size="18" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">Сайт</text>
+  <text x="625.0" y="263.25" fill="#133D6C" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Показывает общие ставки</text>
+  <text x="625.0" y="282.25" fill="#133D6C" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">и принимает заявки на звонок</text>
+  <rect x="940" y="190" width="270" height="108" rx="9" fill="#E4EFFC" stroke="#8AB2DC" />
+  <text x="1075.0" y="217.9" fill="#205992" font-size="14" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Система</text>
+  <text x="1075.0" y="242.8" fill="#133D6C" font-size="18" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">Интернет-банк</text>
+  <text x="1075.0" y="263.25" fill="#133D6C" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Показывает условия и счета,</text>
+  <text x="1075.0" y="282.25" fill="#133D6C" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">запрашивает код</text>
+  <rect x="1390" y="190" width="270" height="108" rx="9" fill="#16324A" stroke="#16324A" />
+  <text x="1525.0" y="217.9" fill="#CCE0F1" font-size="14" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Человек</text>
+  <text x="1525.0" y="242.8" fill="#FFFFFF" font-size="18" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">Клиент банка</text>
+  <text x="1525.0" y="263.25" fill="#FFFFFF" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Выбирает счёт и сумму,</text>
+  <text x="1525.0" y="282.25" fill="#FFFFFF" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">подтверждает заявку</text>
+  <rect x="110" y="406" width="250" height="108" rx="9" fill="#16324A" stroke="#16324A" />
+  <text x="235.0" y="443.4" fill="#CCE0F1" font-size="14" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Человек</text>
+  <text x="235.0" y="468.3" fill="#FFFFFF" font-size="18" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">Оператор банка</text>
+  <text x="235.0" y="488.75" fill="#FFFFFF" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Обсуждает условия и визит</text>
+  <rect x="490" y="406" width="270" height="108" rx="9" fill="#E4EFFC" stroke="#8AB2DC" />
+  <text x="625.0" y="433.9" fill="#205992" font-size="14" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Система</text>
+  <text x="625.0" y="458.8" fill="#133D6C" font-size="18" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">Система кол-центра</text>
+  <text x="625.0" y="479.25" fill="#133D6C" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Ставит задачу на звонок,</text>
+  <text x="625.0" y="498.25" fill="#133D6C" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">регистрирует результат</text>
+  <rect x="940" y="406" width="270" height="108" rx="9" fill="#205992" stroke="#205992" />
+  <text x="1075.0" y="433.9" fill="#D6EAFB" font-size="14" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Система</text>
+  <text x="1075.0" y="458.8" fill="#FFFFFF" font-size="18" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">Сервис вкладов</text>
+  <text x="1075.0" y="479.25" fill="#FFFFFF" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Хранит копию ставок, проверяет</text>
+  <text x="1075.0" y="498.25" fill="#FFFFFF" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">код и передаёт заявки</text>
+  <rect x="1390" y="406" width="270" height="108" rx="9" fill="#E4EFFC" stroke="#8AB2DC" />
+  <text x="1525.0" y="443.4" fill="#205992" font-size="14" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Система</text>
+  <text x="1525.0" y="468.3" fill="#133D6C" font-size="18" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">СМС-шлюз</text>
+  <text x="1525.0" y="488.75" fill="#133D6C" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Принимает код и уведомления</text>
+  <rect x="110" y="622" width="250" height="108" rx="9" fill="#16324A" stroke="#16324A" />
+  <text x="235.0" y="649.9" fill="#CCE0F1" font-size="14" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Человек</text>
+  <text x="235.0" y="674.8" fill="#FFFFFF" font-size="18" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">Менеджер отделения</text>
+  <text x="235.0" y="695.25" fill="#FFFFFF" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Проверяет документы,</text>
+  <text x="235.0" y="714.25" fill="#FFFFFF" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">фиксирует согласие в АБС</text>
+  <rect x="490" y="622" width="270" height="108" rx="9" fill="#E4EFFC" stroke="#8AB2DC" />
+  <text x="625.0" y="649.9" fill="#205992" font-size="14" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Система</text>
+  <text x="625.0" y="674.8" fill="#133D6C" font-size="18" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">АБС</text>
+  <text x="625.0" y="695.25" fill="#133D6C" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Ведёт ставки, согласует</text>
+  <text x="625.0" y="714.25" fill="#133D6C" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">и открывает вклады</text>
+  <rect x="940" y="622" width="270" height="108" rx="9" fill="#16324A" stroke="#16324A" />
+  <text x="1075.0" y="649.9" fill="#CCE0F1" font-size="14" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Человек</text>
+  <text x="1075.0" y="674.8" fill="#FFFFFF" font-size="18" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">Менеджер депозитов</text>
+  <text x="1075.0" y="695.25" fill="#FFFFFF" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Публикует условия,</text>
+  <text x="1075.0" y="714.25" fill="#FFFFFF" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">подтверждает заявки</text>
+  <rect x="1390" y="622" width="270" height="108" rx="9" fill="#F0F2F5" stroke="#A8B4C0" />
+  <text x="1525.0" y="659.4" fill="#53677A" font-size="14" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Внешняя система</text>
+  <text x="1525.0" y="684.3" fill="#2F4559" font-size="18" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">Телеком-оператор</text>
+  <text x="1525.0" y="704.75" fill="#2F4559" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Доставляет сообщения</text>
+  <rect x="490" y="838" width="270" height="108" rx="9" fill="#16324A" stroke="#16324A" />
+  <text x="625.0" y="875.4" fill="#CCE0F1" font-size="14" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Человек</text>
+  <text x="625.0" y="900.3" fill="#FFFFFF" font-size="18" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">Менеджер кредитов</text>
+  <text x="625.0" y="920.75" fill="#FFFFFF" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Рассчитывает ставки и риск</text>
+  <polyline points="360,244.0 490,244.0" stroke="#496479" fill="none" stroke-width="1.7" />
+  <polygon points="490,244.0 480.0,248.5 480.0,239.5" fill="#496479" />
+  <rect x="385.0" y="223.0" width="80" height="42" rx="3" fill="#FFFFFF" stroke="none" />
+  <text x="425.0" y="239.75" fill="#496479" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Заявка</text>
+  <text x="425.0" y="258.75" fill="#496479" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">на звонок</text>
+  <polyline points="1390,244.0 1210,244.0" stroke="#496479" fill="none" stroke-width="1.7" />
+  <polygon points="1210,244.0 1220.0,239.5 1220.0,248.5" fill="#496479" />
+  <rect x="1249.0" y="232.5" width="102" height="23" rx="3" fill="#FFFFFF" stroke="none" />
+  <text x="1300.0" y="249.25" fill="#496479" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Заявка и код</text>
+  <polyline points="716.8,298 716.8,350 972.4,350 972.4,406" stroke="#496479" fill="none" stroke-width="1.7" />
+  <polygon points="972.4,406 967.9,396.0 976.9,396.0" fill="#496479" />
+  <polygon points="716.8,298 721.3,308.0 712.3,308.0" fill="#496479" />
+  <rect x="782.0999999999999" y="340.5" width="125" height="23" rx="3" fill="#FFFFFF" stroke="none" />
+  <text x="844.5999999999999" y="357.25" fill="#496479" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Ставки и заявка</text>
+  <polyline points="1075.0,298 1075.0,406" stroke="#496479" fill="none" stroke-width="1.7" />
+  <polygon points="1075.0,406 1070.5,396.0 1079.5,396.0" fill="#496479" />
+  <polygon points="1075.0,298 1079.5,308.0 1070.5,308.0" fill="#496479" />
+  <rect x="1014.5" y="331.0" width="121" height="42" rx="3" fill="#FFFFFF" stroke="none" />
+  <text x="1075.0" y="347.75" fill="#496479" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Ставки, заявка,</text>
+  <text x="1075.0" y="366.75" fill="#496479" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">код и статус</text>
+  <polyline points="940,460.0 760,460.0" stroke="#496479" fill="none" stroke-width="1.7" />
+  <polygon points="760,460.0 770.0,455.5 770.0,464.5" fill="#496479" />
+  <rect x="793.5" y="448.5" width="113" height="23" rx="3" fill="#FFFFFF" stroke="none" />
+  <text x="850.0" y="465.25" fill="#496479" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Запрос звонка</text>
+  <polyline points="360,460.0 490,460.0" stroke="#496479" fill="none" stroke-width="1.7" />
+  <polygon points="490,460.0 480.0,464.5 480.0,455.5" fill="#496479" />
+  <rect x="386.5" y="439.0" width="77" height="42" rx="3" fill="#FFFFFF" stroke="none" />
+  <text x="425.0" y="455.75" fill="#496479" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Карточка</text>
+  <text x="425.0" y="474.75" fill="#496479" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">звонка</text>
+  <polyline points="235.0,406 235.0,298" stroke="#995015" fill="none" stroke-width="1.7" stroke-dasharray="7 5" />
+  <polygon points="235.0,298 239.5,308.0 230.5,308.0" fill="#995015" />
+  <rect x="175.5" y="340.5" width="119" height="23" rx="3" fill="#FFFFFF" stroke="none" />
+  <text x="235.0" y="357.25" fill="#995015" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Перезванивает</text>
+  <polyline points="110,244.0 51,244 51,676 110,676.0" stroke="#995015" fill="none" stroke-width="1.7" stroke-dasharray="7 5" />
+  <polygon points="110,676.0 100.0,680.5 100.0,671.5" fill="#995015" />
+  <rect x="15.5" y="439.0" width="71" height="42" rx="3" fill="#FFFFFF" stroke="none" />
+  <text x="51.0" y="455.75" fill="#995015" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Визит и</text>
+  <text x="51.0" y="474.75" fill="#995015" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">подпись</text>
+  <polyline points="625.0,514 625.0,622" stroke="#496479" fill="none" stroke-width="1.7" />
+  <polygon points="625.0,622 620.5,612.0 629.5,612.0" fill="#496479" />
+  <rect x="565.0" y="556.5" width="120" height="23" rx="3" fill="#FFFFFF" stroke="none" />
+  <text x="625.0" y="573.25" fill="#496479" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Заявка и номер</text>
+  <polyline points="980.5,514 980.5,567 716.8,567 716.8,622" stroke="#496479" fill="none" stroke-width="1.7" />
+  <polygon points="716.8,622 712.3,612.0 721.3,612.0" fill="#496479" />
+  <polygon points="980.5,514 985.0,524.0 976.0,524.0" fill="#496479" />
+  <rect x="790.65" y="547.0" width="116" height="42" rx="3" fill="#FFFFFF" stroke="none" />
+  <text x="848.65" y="563.75" fill="#496479" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Заявки, ставки</text>
+  <text x="848.65" y="582.75" fill="#496479" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">и статусы</text>
+  <polyline points="360,676.0 490,676.0" stroke="#496479" fill="none" stroke-width="1.7" />
+  <polygon points="490,676.0 480.0,680.5 480.0,671.5" fill="#496479" />
+  <rect x="385.5" y="655.0" width="79" height="42" rx="3" fill="#FFFFFF" stroke="none" />
+  <text x="425.0" y="671.75" fill="#496479" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Согласие</text>
+  <text x="425.0" y="690.75" fill="#496479" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">и версия</text>
+  <polyline points="940,676.0 760,676.0" stroke="#496479" fill="none" stroke-width="1.7" />
+  <polygon points="760,676.0 770.0,671.5 770.0,680.5" fill="#496479" />
+  <rect x="775.5" y="664.5" width="149" height="23" rx="3" fill="#FFFFFF" stroke="none" />
+  <text x="850.0" y="681.25" fill="#496479" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Условия и решение</text>
+  <polyline points="625.0,838 625.0,730" stroke="#496479" fill="none" stroke-width="1.7" />
+  <polygon points="625.0,730 629.5,740.0 620.5,740.0" fill="#496479" />
+  <rect x="540.0" y="772.5" width="170" height="23" rx="3" fill="#FFFFFF" stroke="none" />
+  <text x="625.0" y="789.25" fill="#496479" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Ставки и оценка риска</text>
+  <polyline points="1210,460.0 1390,460.0" stroke="#496479" fill="none" stroke-width="1.7" />
+  <polygon points="1390,460.0 1380.0,464.5 1380.0,455.5" fill="#496479" />
+  <rect x="1251.0" y="439.0" width="98" height="42" rx="3" fill="#FFFFFF" stroke="none" />
+  <text x="1300.0" y="455.75" fill="#496479" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Код, ставка,</text>
+  <text x="1300.0" y="474.75" fill="#496479" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">открытие</text>
+  <polyline points="1525.0,514 1525.0,622" stroke="#496479" fill="none" stroke-width="1.7" />
+  <polygon points="1525.0,622 1520.5,612.0 1529.5,612.0" fill="#496479" />
+  <rect x="1465.0" y="556.5" width="120" height="23" rx="3" fill="#FFFFFF" stroke="none" />
+  <text x="1525.0" y="573.25" fill="#496479" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Передаёт СМС</text>
+  <polyline points="1660,676.0 1718,676 1718,244 1660,244.0" stroke="#496479" fill="none" stroke-width="1.7" />
+  <polygon points="1660,244.0 1670.0,239.5 1670.0,248.5" fill="#496479" />
+  <rect x="1693.5" y="448.5" width="49" height="23" rx="3" fill="#FFFFFF" stroke="none" />
+  <text x="1718.0" y="465.25" fill="#496479" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">СМС</text>
+  <polyline points="1660,712.72 1770,712.72 1770,151 235,151 235.0,190" stroke="#496479" fill="none" stroke-width="1.7" />
+  <polygon points="235.0,190 230.5,180.0 239.5,180.0" fill="#496479" />
+  <rect x="814.0" y="139.5" width="212" height="23" rx="3" fill="#FFFFFF" stroke="none" />
+  <text x="920.0" y="156.25" fill="#496479" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">СМС о ставке и об открытии</text>
+  <rect x="940" y="798" width="720" height="108" rx="0" fill="#F1F5F9" stroke="none" />
+  <text x="954" y="836.95" fill="#496479" font-size="17" font-weight="normal" font-family="Arial, sans-serif" text-anchor="start">Если ставка изменилась, банк снова запрашивает согласие.</text>
+  <text x="954" y="857.95" fill="#496479" font-size="17" font-weight="normal" font-family="Arial, sans-serif" text-anchor="start">В отделении клиент подписывает договор с новой ставкой.</text>
+  <text x="954" y="878.95" fill="#496479" font-size="17" font-weight="normal" font-family="Arial, sans-serif" text-anchor="start">В интернет-банке клиент видит обе ставки и вводит новый код.</text>
+</svg>

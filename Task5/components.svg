@@ -1,0 +1,254 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2110" height="1530" viewBox="0 0 2110 1530">
+  <title>Обработка заявки в Кредитном конвейере</title>
+  <rect width="2110" height="1530" fill="#FFFFFF" />
+  <text x="41" y="38.9" fill="#006F64" font-size="14" font-weight="bold" font-family="Arial, sans-serif" text-anchor="start">БАНК «СТАНДАРТ»    /    05     КРЕДИТЫ                                      C4   •   3     КОМПОНЕНТЫ</text>
+  <text x="41" y="79.5" fill="#16324A" font-size="30" font-weight="bold" font-family="Arial, sans-serif" text-anchor="start">Обработка заявки в Кредитном конвейере</text>
+  <text x="41" y="111.95" fill="#496479" font-size="17" font-weight="normal" font-family="Arial, sans-serif" text-anchor="start">Вверху показан путь заявки через Camunda, ниже — источники данных для ночного расчёта. Пунктиром обозначены фоновые операции.</text>
+  <rect x="417" y="165" width="1276" height="840" rx="10" fill="#F7FAFC" stroke="#8DA7BB" stroke-dasharray="6 4" />
+  <text x="436" y="189.25" fill="#205992" font-size="15" font-weight="bold" font-family="Arial, sans-serif" text-anchor="start">Приложение Кредитного конвейера    /    Java, Camunda</text>
+  <rect x="35" y="221" width="280" height="110" rx="9" fill="#E4EFFC" stroke="#8AB2DC" />
+  <text x="175.0" y="249.9" fill="#205992" font-size="14" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Система · PHP, React</text>
+  <text x="175.0" y="274.8" fill="#133D6C" font-size="18" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">Сайт</text>
+  <text x="175.0" y="295.25" fill="#133D6C" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Анкета нового клиента,</text>
+  <text x="175.0" y="314.25" fill="#133D6C" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">публичные условия</text>
+  <rect x="475" y="221" width="280" height="110" rx="9" fill="#E2F3F0" stroke="#71B4A7" />
+  <text x="615.0" y="249.9" fill="#006F64" font-size="14" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Компонент</text>
+  <text x="615.0" y="274.8" fill="#064E46" font-size="18" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">API каналов</text>
+  <text x="615.0" y="295.25" fill="#064E46" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Различает каналы, проверяет</text>
+  <text x="615.0" y="314.25" fill="#064E46" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">поля и права доступа</text>
+  <rect x="915" y="221" width="280" height="110" rx="9" fill="#E2F3F0" stroke="#71B4A7" />
+  <text x="1055.0" y="249.9" fill="#006F64" font-size="14" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Компонент</text>
+  <text x="1055.0" y="274.8" fill="#064E46" font-size="18" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">Каталог кредитов</text>
+  <text x="1055.0" y="295.25" fill="#064E46" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Условия продукта, срок</text>
+  <text x="1055.0" y="314.25" fill="#064E46" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">и доступное предложение</text>
+  <rect x="1355" y="221" width="280" height="110" rx="9" fill="#E2F3F0" stroke="#71B4A7" />
+  <text x="1495.0" y="249.9" fill="#006F64" font-size="14" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Компонент</text>
+  <text x="1495.0" y="274.8" fill="#064E46" font-size="18" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">Предодобрение</text>
+  <text x="1495.0" y="295.25" fill="#064E46" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Планирует ночной расчёт,</text>
+  <text x="1495.0" y="314.25" fill="#064E46" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">обновляет сумму и срок</text>
+  <rect x="1795" y="221" width="280" height="110" rx="9" fill="#E4EFFC" stroke="#8AB2DC" />
+  <text x="1935.0" y="249.9" fill="#205992" font-size="14" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Система · Flask</text>
+  <text x="1935.0" y="274.8" fill="#133D6C" font-size="18" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">Система скоринга</text>
+  <text x="1935.0" y="295.25" fill="#133D6C" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Рейтинг, расчёт лимита</text>
+  <text x="1935.0" y="314.25" fill="#133D6C" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">и повторная проверка</text>
+  <rect x="35" y="427" width="280" height="110" rx="9" fill="#E4EFFC" stroke="#8AB2DC" />
+  <text x="175.0" y="455.9" fill="#205992" font-size="14" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Система · .NET</text>
+  <text x="175.0" y="480.8" fill="#133D6C" font-size="18" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">Интернет-банк</text>
+  <text x="175.0" y="501.25" fill="#133D6C" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Сумма, счёт, предложение,</text>
+  <text x="175.0" y="520.25" fill="#133D6C" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">подтверждение заявки</text>
+  <rect x="475" y="427" width="280" height="110" rx="9" fill="#E2F3F0" stroke="#71B4A7" />
+  <text x="615.0" y="455.9" fill="#006F64" font-size="14" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Компонент</text>
+  <text x="615.0" y="480.8" fill="#064E46" font-size="18" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">Реестр заявок</text>
+  <text x="615.0" y="501.25" fill="#064E46" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Создаёт дело один раз,</text>
+  <text x="615.0" y="520.25" fill="#064E46" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">находит его по номеру</text>
+  <rect x="915" y="427" width="280" height="110" rx="9" fill="#E2F3F0" stroke="#71B4A7" />
+  <text x="1055.0" y="455.9" fill="#006F64" font-size="14" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Компонент</text>
+  <text x="1055.0" y="480.8" fill="#064E46" font-size="18" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">Процесс заявки</text>
+  <text x="1055.0" y="501.25" fill="#064E46" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Ветвление по каналу, статус,</text>
+  <text x="1055.0" y="520.25" fill="#064E46" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">ожидание данных и решение</text>
+  <rect x="1355" y="427" width="280" height="110" rx="9" fill="#E2F3F0" stroke="#71B4A7" />
+  <text x="1495.0" y="455.9" fill="#006F64" font-size="14" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Компонент</text>
+  <text x="1495.0" y="480.8" fill="#064E46" font-size="18" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">Вызов скоринга</text>
+  <text x="1495.0" y="501.25" fill="#064E46" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Выбирает режим проверки,</text>
+  <text x="1495.0" y="520.25" fill="#064E46" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">обрабатывает тайм-аут</text>
+  <rect x="1795" y="427" width="280" height="110" rx="9" fill="#F0F2F5" stroke="#A8B4C0" />
+  <text x="1935.0" y="465.4" fill="#53677A" font-size="14" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Внешняя система</text>
+  <text x="1935.0" y="490.3" fill="#2F4559" font-size="18" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">БКИ</text>
+  <text x="1935.0" y="510.75" fill="#2F4559" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Кредитная история онлайн</text>
+  <rect x="35" y="633" width="280" height="110" rx="9" fill="#E4EFFC" stroke="#8AB2DC" />
+  <text x="175.0" y="661.9" fill="#205992" font-size="14" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Система · Delphi</text>
+  <text x="175.0" y="686.8" fill="#133D6C" font-size="18" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">АБС</text>
+  <text x="175.0" y="707.25" fill="#133D6C" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Проверка данных в отделении,</text>
+  <text x="175.0" y="726.25" fill="#133D6C" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">зачисление и ответ о проводке</text>
+  <rect x="475" y="633" width="280" height="110" rx="9" fill="#E2F3F0" stroke="#71B4A7" />
+  <text x="615.0" y="661.9" fill="#006F64" font-size="14" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Компонент</text>
+  <text x="615.0" y="686.8" fill="#064E46" font-size="18" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">Интеграция с АБС</text>
+  <text x="615.0" y="707.25" fill="#064E46" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Поиск, новая заявка,</text>
+  <text x="615.0" y="726.25" fill="#064E46" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">привязка клиента</text>
+  <rect x="915" y="633" width="280" height="110" rx="9" fill="#E2F3F0" stroke="#71B4A7" />
+  <text x="1055.0" y="661.9" fill="#006F64" font-size="14" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Компонент</text>
+  <text x="1055.0" y="686.8" fill="#064E46" font-size="18" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">Задачи менеджеров</text>
+  <text x="1055.0" y="707.25" fill="#064E46" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Отдельная очередь и срок</text>
+  <text x="1055.0" y="726.25" fill="#064E46" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">для предодобренных заявок</text>
+  <rect x="1355" y="633" width="280" height="110" rx="9" fill="#E2F3F0" stroke="#71B4A7" />
+  <text x="1495.0" y="661.9" fill="#006F64" font-size="14" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Компонент</text>
+  <text x="1495.0" y="686.8" fill="#064E46" font-size="18" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">Подтверждение и СМС</text>
+  <text x="1495.0" y="707.25" fill="#064E46" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Проверка кода, отправка</text>
+  <text x="1495.0" y="726.25" fill="#064E46" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">статусов и повтор доставки</text>
+  <rect x="1795" y="633" width="280" height="110" rx="9" fill="#E4EFFC" stroke="#8AB2DC" />
+  <text x="1935.0" y="661.9" fill="#205992" font-size="14" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Система</text>
+  <text x="1935.0" y="686.8" fill="#133D6C" font-size="18" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">СМС-шлюз</text>
+  <text x="1935.0" y="707.25" fill="#133D6C" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Отправляет сообщения</text>
+  <text x="1935.0" y="726.25" fill="#133D6C" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">через оператора связи</text>
+  <rect x="35" y="839" width="280" height="110" rx="9" fill="#E2F3F0" stroke="#71B4A7" />
+  <text x="175.0" y="867.9" fill="#006F64" font-size="14" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">База данных · Oracle</text>
+  <text x="175.0" y="892.8" fill="#064E46" font-size="18" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">База конвейера</text>
+  <text x="175.0" y="913.25" fill="#064E46" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Продукты, лимиты, заявки,</text>
+  <text x="175.0" y="932.25" fill="#064E46" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">решения и задания на СМС</text>
+  <rect x="475" y="839" width="280" height="110" rx="9" fill="#E2F3F0" stroke="#71B4A7" />
+  <text x="615.0" y="867.9" fill="#006F64" font-size="14" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Компонент</text>
+  <text x="615.0" y="892.8" fill="#064E46" font-size="18" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">Доступ к данным</text>
+  <text x="615.0" y="913.25" fill="#064E46" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Выгрузка распоряжений,</text>
+  <text x="615.0" y="932.25" fill="#064E46" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">чтение результатов проводок</text>
+  <rect x="915" y="839" width="280" height="110" rx="9" fill="#E2F3F0" stroke="#71B4A7" />
+  <text x="1055.0" y="867.9" fill="#006F64" font-size="14" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Компонент</text>
+  <text x="1055.0" y="892.8" fill="#064E46" font-size="18" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">Рабочее место</text>
+  <text x="1055.0" y="913.25" fill="#064E46" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Показывает дело и оценку,</text>
+  <text x="1055.0" y="932.25" fill="#064E46" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">сохраняет решение</text>
+  <rect x="1795" y="839" width="280" height="110" rx="9" fill="#16324A" stroke="#16324A" />
+  <text x="1935.0" y="867.9" fill="#CCE0F1" font-size="14" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Человек</text>
+  <text x="1935.0" y="892.8" fill="#FFFFFF" font-size="18" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">Менеджер по кредитам</text>
+  <text x="1935.0" y="913.25" fill="#FFFFFF" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Проверяет заявку и выбирает</text>
+  <text x="1935.0" y="932.25" fill="#FFFFFF" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">результат рассмотрения</text>
+  <polyline points="315,276.0 475,276.0" stroke="#496479" fill="none" stroke-width="1.7" />
+  <polygon points="475,276.0 465.0,280.5 465.0,271.5" fill="#496479" />
+  <polygon points="315,276.0 325.0,271.5 325.0,280.5" fill="#496479" />
+  <rect x="363.5" y="264.5" width="63" height="23" rx="3" fill="#FFFFFF" stroke="none" />
+  <text x="395.0" y="281.25" fill="#496479" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">HTTPS</text>
+  <polyline points="315,453.4 377,453.4 377,303.5 475,303.5" stroke="#496479" fill="none" stroke-width="1.7" />
+  <polygon points="475,303.5 465.0,308.0 465.0,299.0" fill="#496479" />
+  <polygon points="315,453.4 325.0,448.9 325.0,457.9" fill="#496479" />
+  <rect x="345.5" y="363.5" width="63" height="23" rx="3" fill="#FFFFFF" stroke="none" />
+  <text x="377.0" y="380.25" fill="#496479" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">HTTPS</text>
+  <polyline points="755,276.0 915,276.0" stroke="#496479" fill="none" stroke-width="1.7" />
+  <polygon points="915,276.0 905.0,280.5 905.0,271.5" fill="#496479" />
+  <polygon points="755,276.0 765.0,271.5 765.0,280.5" fill="#496479" />
+  <rect x="770.0" y="264.5" width="130" height="23" rx="3" fill="#FFFFFF" stroke="none" />
+  <text x="835.0" y="281.25" fill="#496479" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Продукт и лимит</text>
+  <polyline points="1195,276.0 1355,276.0" stroke="#496479" fill="none" stroke-width="1.7" />
+  <polygon points="1355,276.0 1345.0,280.5 1345.0,271.5" fill="#496479" />
+  <polygon points="1195,276.0 1205.0,271.5 1205.0,280.5" fill="#496479" />
+  <rect x="1217.0" y="264.5" width="116" height="23" rx="3" fill="#FFFFFF" stroke="none" />
+  <text x="1275.0" y="281.25" fill="#496479" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Лимит клиента</text>
+  <polyline points="1635,276.0 1795,276.0" stroke="#496479" fill="none" stroke-width="1.7" stroke-dasharray="7 5" />
+  <polygon points="1795,276.0 1785.0,280.5 1785.0,271.5" fill="#496479" />
+  <polygon points="1635,276.0 1645.0,271.5 1645.0,280.5" fill="#496479" />
+  <rect x="1658.5" y="264.5" width="113" height="23" rx="3" fill="#FFFFFF" stroke="none" />
+  <text x="1715.0" y="281.25" fill="#496479" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Ночью · REST</text>
+  <polyline points="615.0,331 615.0,427" stroke="#496479" fill="none" stroke-width="1.7" />
+  <polygon points="615.0,427 610.5,417.0 619.5,417.0" fill="#496479" />
+  <polygon points="615.0,331 619.5,341.0 610.5,341.0" fill="#496479" />
+  <rect x="554.5" y="367.5" width="121" height="23" rx="3" fill="#FFFFFF" stroke="none" />
+  <text x="615.0" y="384.25" fill="#496479" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Подача и поиск</text>
+  <polyline points="755,482.0 915,482.0" stroke="#496479" fill="none" stroke-width="1.7" />
+  <polygon points="915,482.0 905.0,486.5 905.0,477.5" fill="#496479" />
+  <polygon points="755,482.0 765.0,477.5 765.0,486.5" fill="#496479" />
+  <rect x="779.5" y="470.5" width="111" height="23" rx="3" fill="#FFFFFF" stroke="none" />
+  <text x="835.0" y="487.25" fill="#496479" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Дело и статус</text>
+  <polyline points="1195,482.0 1355,482.0" stroke="#496479" fill="none" stroke-width="1.7" />
+  <polygon points="1355,482.0 1345.0,486.5 1345.0,477.5" fill="#496479" />
+  <polygon points="1195,482.0 1205.0,477.5 1205.0,486.5" fill="#496479" />
+  <rect x="1211.5" y="470.5" width="127" height="23" rx="3" fill="#FFFFFF" stroke="none" />
+  <text x="1275.0" y="487.25" fill="#496479" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Запрос и оценка</text>
+  <polyline points="1579.0,427 1579,380 1862.2,380 1862.2,331" stroke="#496479" fill="none" stroke-width="1.7" />
+  <polygon points="1862.2,331 1866.7,341.0 1857.7,341.0" fill="#496479" />
+  <polygon points="1579.0,427 1574.5,417.0 1583.5,417.0" fill="#496479" />
+  <rect x="1661.1" y="367.5" width="119" height="23" rx="3" fill="#FFFFFF" stroke="none" />
+  <text x="1720.6" y="384.25" fill="#496479" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Оценка · REST</text>
+  <polyline points="2007.8,331 2007.8,427" stroke="#496479" fill="none" stroke-width="1.7" />
+  <polygon points="2007.8,427 2003.3,417.0 2012.3,417.0" fill="#496479" />
+  <polygon points="2007.8,331 2012.3,341.0 2003.3,341.0" fill="#496479" />
+  <rect x="1945.3" y="367.5" width="125" height="23" rx="3" fill="#FFFFFF" stroke="none" />
+  <text x="2007.8" y="384.25" fill="#496479" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">История · REST</text>
+  <polyline points="315,688.0 475,688.0" stroke="#496479" fill="none" stroke-width="1.7" />
+  <polygon points="475,688.0 465.0,692.5 465.0,683.5" fill="#496479" />
+  <polygon points="315,688.0 325.0,683.5 325.0,692.5" fill="#496479" />
+  <rect x="363.5" y="676.5" width="63" height="23" rx="3" fill="#FFFFFF" stroke="none" />
+  <text x="395.0" y="693.25" fill="#496479" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">HTTPS</text>
+  <polyline points="615.0,633 615.0,537" stroke="#496479" fill="none" stroke-width="1.7" />
+  <polygon points="615.0,537 619.5,547.0 610.5,547.0" fill="#496479" />
+  <polygon points="615.0,633 610.5,623.0 619.5,623.0" fill="#496479" />
+  <rect x="538.5" y="573.5" width="153" height="23" rx="3" fill="#FFFFFF" stroke="none" />
+  <text x="615.0" y="590.25" fill="#496479" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Поиск или создание</text>
+  <polyline points="1055.0,537 1055.0,633" stroke="#496479" fill="none" stroke-width="1.7" />
+  <polygon points="1055.0,633 1050.5,623.0 1059.5,623.0" fill="#496479" />
+  <polygon points="1055.0,537 1059.5,547.0 1050.5,547.0" fill="#496479" />
+  <rect x="985.0" y="573.5" width="140" height="23" rx="3" fill="#FFFFFF" stroke="none" />
+  <text x="1055.0" y="590.25" fill="#496479" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Задача и решение</text>
+  <polyline points="1167.0,537 1167,581 1495,581 1495.0,633" stroke="#496479" fill="none" stroke-width="1.7" />
+  <polygon points="1495.0,633 1490.5,623.0 1499.5,623.0" fill="#496479" />
+  <polygon points="1167.0,537 1171.5,547.0 1162.5,547.0" fill="#496479" />
+  <rect x="1274.5" y="573.5" width="113" height="23" rx="3" fill="#FFFFFF" stroke="none" />
+  <text x="1331.0" y="590.25" fill="#496479" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Код и статусы</text>
+  <polyline points="1635,688.0 1795,688.0" stroke="#496479" fill="none" stroke-width="1.7" />
+  <polygon points="1795,688.0 1785.0,692.5 1785.0,683.5" fill="#496479" />
+  <rect x="1683.5" y="676.5" width="63" height="23" rx="3" fill="#FFFFFF" stroke="none" />
+  <text x="1715.0" y="693.25" fill="#496479" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">HTTPS</text>
+  <polyline points="1055.0,743 1055.0,839" stroke="#496479" fill="none" stroke-width="1.7" />
+  <polygon points="1055.0,839 1050.5,829.0 1059.5,829.0" fill="#496479" />
+  <polygon points="1055.0,743 1059.5,753.0 1050.5,753.0" fill="#496479" />
+  <rect x="1017.5" y="779.5" width="75" height="23" rx="3" fill="#FFFFFF" stroke="none" />
+  <text x="1055.0" y="796.25" fill="#496479" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Очередь</text>
+  <polyline points="1795,894.0 1195,894.0" stroke="#496479" fill="none" stroke-width="1.7" />
+  <polygon points="1195,894.0 1205.0,889.5 1205.0,898.5" fill="#496479" />
+  <rect x="1410.0" y="882.5" width="170" height="23" rx="3" fill="#FFFFFF" stroke="none" />
+  <text x="1495.0" y="899.25" fill="#496479" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Рассматривает заявку</text>
+  <polyline points="738.2,537 738.2,565 817,565 817,792 738.2,792 738.2,839" stroke="#496479" fill="none" stroke-width="1.7" />
+  <polygon points="738.2,839 733.7,829.0 742.7,829.0" fill="#496479" />
+  <polygon points="738.2,537 742.7,547.0 733.7,547.0" fill="#496479" />
+  <rect x="778.0" y="669.0" width="78" height="42" rx="3" fill="#FFFFFF" stroke="none" />
+  <text x="817.0" y="685.75" fill="#496479" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Дело и</text>
+  <text x="817.0" y="704.75" fill="#496479" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">проводка</text>
+  <polyline points="475,894.0 315,894.0" stroke="#496479" fill="none" stroke-width="1.7" />
+  <polygon points="315,894.0 325.0,889.5 325.0,898.5" fill="#496479" />
+  <polygon points="475,894.0 465.0,898.5 465.0,889.5" fill="#496479" />
+  <rect x="373.0" y="882.5" width="44" height="23" rx="3" fill="#FFFFFF" stroke="none" />
+  <text x="395.0" y="899.25" fill="#496479" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">SQL</text>
+  <polyline points="93.8,839 93.8,743" stroke="#496479" fill="none" stroke-width="1.7" stroke-dasharray="7 5" />
+  <polygon points="93.8,743 98.3,753.0 89.3,753.0" fill="#496479" />
+  <rect x="54.3" y="779.5" width="79" height="23" rx="3" fill="#FFFFFF" stroke="none" />
+  <text x="93.8" y="796.25" fill="#496479" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">К выдаче</text>
+  <polyline points="256.20000000000005,743 256.20000000000005,839" stroke="#006F64" fill="none" stroke-width="1.7" stroke-dasharray="7 5" />
+  <polygon points="256.20000000000005,839 251.70000000000005,829.0 260.70000000000005,829.0" fill="#006F64" />
+  <rect x="213.20000000000005" y="770.0" width="86" height="42" rx="3" fill="#FFFFFF" stroke="none" />
+  <text x="256.20000000000005" y="786.75" fill="#006F64" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Результат</text>
+  <text x="256.20000000000005" y="805.75" fill="#006F64" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">проводки</text>
+  <text x="37" y="1060.4" fill="#16324A" font-size="24" font-weight="bold" font-family="Arial, sans-serif" text-anchor="start">Ночной расчёт кредитного лимита</text>
+  <text x="37" y="1097.95" fill="#496479" font-size="17" font-weight="normal" font-family="Arial, sans-serif" text-anchor="start">Обе выгрузки поступают в скоринг раз в сутки. Для нового клиента с сайта при подаче используем только ответ БКИ.</text>
+  <rect x="35" y="1142" width="314" height="104" rx="9" fill="#E2F3F0" stroke="#71B4A7" />
+  <text x="192.0" y="1177.4" fill="#006F64" font-size="14" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">База данных · Oracle</text>
+  <text x="192.0" y="1202.3" fill="#064E46" font-size="18" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">База АБС</text>
+  <text x="192.0" y="1222.75" fill="#064E46" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Клиенты и фактические платежи</text>
+  <rect x="35" y="1344" width="314" height="104" rx="9" fill="#E2F3F0" stroke="#71B4A7" />
+  <text x="192.0" y="1379.4" fill="#006F64" font-size="14" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">База данных · Oracle</text>
+  <text x="192.0" y="1404.3" fill="#064E46" font-size="18" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">База конвейера</text>
+  <text x="192.0" y="1424.75" fill="#064E46" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Номера платежей по договорам</text>
+  <rect x="694" y="1243" width="334" height="104" rx="9" fill="#E4EFFC" stroke="#8AB2DC" />
+  <text x="861.0" y="1268.9" fill="#205992" font-size="14" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Система · Flask</text>
+  <text x="861.0" y="1293.8" fill="#133D6C" font-size="18" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">Система скоринга</text>
+  <text x="861.0" y="1314.25" fill="#133D6C" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Сопоставляет платежи с договорами,</text>
+  <text x="861.0" y="1333.25" fill="#133D6C" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">проверяет полноту данных за дату</text>
+  <rect x="1320" y="1243" width="312" height="104" rx="9" fill="#E2F3F0" stroke="#71B4A7" />
+  <text x="1476.0" y="1268.9" fill="#006F64" font-size="14" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Компонент · Camunda</text>
+  <text x="1476.0" y="1293.8" fill="#064E46" font-size="18" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">Предодобрение</text>
+  <text x="1476.0" y="1314.25" fill="#064E46" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Проверяет дату загрузки, ночью</text>
+  <text x="1476.0" y="1333.25" fill="#064E46" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">запрашивает и сохраняет лимит</text>
+  <rect x="1810" y="1243" width="266" height="104" rx="9" fill="#E4EFFC" stroke="#8AB2DC" />
+  <text x="1943.0" y="1268.9" fill="#205992" font-size="14" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Система</text>
+  <text x="1943.0" y="1293.8" fill="#133D6C" font-size="18" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">Интернет-банк</text>
+  <text x="1943.0" y="1314.25" fill="#133D6C" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Показывает сумму и срок</text>
+  <text x="1943.0" y="1333.25" fill="#133D6C" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">действия предложения</text>
+  <polyline points="349,1194.0 767.48,1194 767.48,1243" stroke="#496479" fill="none" stroke-width="1.7" stroke-dasharray="7 5" />
+  <polygon points="767.48,1243 762.98,1233.0 771.98,1233.0" fill="#496479" />
+  <rect x="438.0" y="1182.5" width="148" height="23" rx="3" fill="#FFFFFF" stroke="none" />
+  <text x="512.0" y="1199.25" fill="#496479" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Клиенты и платежи</text>
+  <polyline points="349,1396.0 767.48,1396 767.48,1347" stroke="#496479" fill="none" stroke-width="1.7" stroke-dasharray="7 5" />
+  <polygon points="767.48,1347 771.98,1357.0 762.98,1357.0" fill="#496479" />
+  <rect x="443.5" y="1384.5" width="137" height="23" rx="3" fill="#FFFFFF" stroke="none" />
+  <text x="512.0" y="1401.25" fill="#496479" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Номера платежей</text>
+  <polyline points="1320,1266.92 1028,1266.92" stroke="#496479" fill="none" stroke-width="1.7" stroke-dasharray="7 5" />
+  <polygon points="1028,1266.92 1038.0,1262.42 1038.0,1271.42" fill="#496479" />
+  <rect x="1060.0" y="1255.42" width="228" height="23" rx="3" fill="#FFFFFF" stroke="none" />
+  <text x="1174.0" y="1272.17" fill="#496479" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Дата выгрузки и запрос оценки</text>
+  <polyline points="1028,1323.08 1320,1323.08" stroke="#006F64" fill="none" stroke-width="1.7" stroke-dasharray="7 5" />
+  <polygon points="1320,1323.08 1310.0,1327.58 1310.0,1318.58" fill="#006F64" />
+  <rect x="1071.0" y="1311.58" width="206" height="23" rx="3" fill="#FFFFFF" stroke="none" />
+  <text x="1174.0" y="1328.33" fill="#006F64" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Готовность данных и лимит</text>
+  <polyline points="1632,1295.0 1810,1295.0" stroke="#496479" fill="none" stroke-width="1.7" />
+  <polygon points="1810,1295.0 1800.0,1299.5 1800.0,1290.5" fill="#496479" />
+  <rect x="1665.5" y="1274.0" width="111" height="42" rx="3" fill="#FFFFFF" stroke="none" />
+  <text x="1721.0" y="1290.75" fill="#496479" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Через каталог</text>
+  <text x="1721.0" y="1309.75" fill="#496479" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">и API каналов</text>
+  <rect x="694" y="1419" width="1382" height="46" rx="0" fill="#F1F5F9" stroke="none" />
+  <text x="708" y="1447.95" fill="#496479" font-size="17" font-weight="normal" font-family="Arial, sans-serif" text-anchor="start">Если даты двух выгрузок расходятся, конвейер пропускает ночной расчёт. Днём скоринг обслуживает текущие заявки.</text>
+</svg>

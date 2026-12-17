@@ -1,0 +1,380 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1960" height="1695" viewBox="0 0 1960 1695">
+  <title>План изменений на год</title>
+  <rect width="1960" height="1695" fill="#FFFFFF" />
+  <text x="41" y="38.9" fill="#006F64" font-size="14" font-weight="bold" font-family="Arial, sans-serif" text-anchor="start">БАНК «СТАНДАРТ»    /    04     ДОРОЖНАЯ КАРТА</text>
+  <text x="41" y="79.5" fill="#16324A" font-size="30" font-weight="bold" font-family="Arial, sans-serif" text-anchor="start">План изменений на год</text>
+  <text x="41" y="111.95" fill="#496479" font-size="17" font-weight="normal" font-family="Arial, sans-serif" text-anchor="start">Месяцы отсчитываются от старта проекта. Задачи T1–T8 относятся к передаче ставок. В шестом месяце запускаем MVP, в двенадцатом — целевой процесс.</text>
+  <rect x="40" y="150" width="252" height="95" rx="0" fill="#16324A" stroke="#FFFFFF" />
+  <text x="54" y="204.15" fill="#FFFFFF" font-size="19" font-weight="bold" font-family="Arial, sans-serif" text-anchor="start">Системы и команды</text>
+  <rect x="292" y="150" width="405" height="50" rx="0" fill="#205992" stroke="#FFFFFF" />
+  <text x="494.5" y="181.3" fill="#FFFFFF" font-size="18" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">I квартал    /    Подготовка</text>
+  <rect x="697" y="150" width="405" height="50" rx="0" fill="#205992" stroke="#FFFFFF" />
+  <text x="899.5" y="181.3" fill="#FFFFFF" font-size="18" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">II квартал    /    Запуск MVP</text>
+  <rect x="1102" y="150" width="405" height="50" rx="0" fill="#006F64" stroke="#FFFFFF" />
+  <text x="1304.5" y="181.3" fill="#FFFFFF" font-size="18" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">III квартал    /    Автоматизация</text>
+  <rect x="1507" y="150" width="405" height="50" rx="0" fill="#006F64" stroke="#FFFFFF" />
+  <text x="1709.5" y="181.3" fill="#FFFFFF" font-size="18" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">IV квартал    /    Запуск кредитов</text>
+  <rect x="292" y="200" width="135" height="45" rx="0" fill="#E4EFFC" stroke="#FFFFFF" />
+  <text x="359.5" y="228.1" fill="#16324A" font-size="16" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">Месяц 1</text>
+  <rect x="427" y="200" width="135" height="45" rx="0" fill="#E4EFFC" stroke="#FFFFFF" />
+  <text x="494.5" y="228.1" fill="#16324A" font-size="16" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">Месяц 2</text>
+  <rect x="562" y="200" width="135" height="45" rx="0" fill="#E4EFFC" stroke="#FFFFFF" />
+  <text x="629.5" y="228.1" fill="#16324A" font-size="16" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">Месяц 3</text>
+  <rect x="697" y="200" width="135" height="45" rx="0" fill="#E4EFFC" stroke="#FFFFFF" />
+  <text x="764.5" y="228.1" fill="#16324A" font-size="16" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">Месяц 4</text>
+  <rect x="832" y="200" width="135" height="45" rx="0" fill="#E4EFFC" stroke="#FFFFFF" />
+  <text x="899.5" y="228.1" fill="#16324A" font-size="16" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">Месяц 5</text>
+  <rect x="967" y="200" width="135" height="45" rx="0" fill="#E4EFFC" stroke="#FFFFFF" />
+  <text x="1034.5" y="228.1" fill="#16324A" font-size="16" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">Месяц 6</text>
+  <rect x="1102" y="200" width="135" height="45" rx="0" fill="#E2F3F0" stroke="#FFFFFF" />
+  <text x="1169.5" y="228.1" fill="#16324A" font-size="16" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">Месяц 7</text>
+  <rect x="1237" y="200" width="135" height="45" rx="0" fill="#E2F3F0" stroke="#FFFFFF" />
+  <text x="1304.5" y="228.1" fill="#16324A" font-size="16" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">Месяц 8</text>
+  <rect x="1372" y="200" width="135" height="45" rx="0" fill="#E2F3F0" stroke="#FFFFFF" />
+  <text x="1439.5" y="228.1" fill="#16324A" font-size="16" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">Месяц 9</text>
+  <rect x="1507" y="200" width="135" height="45" rx="0" fill="#E2F3F0" stroke="#FFFFFF" />
+  <text x="1574.5" y="228.1" fill="#16324A" font-size="16" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">Месяц 10</text>
+  <rect x="1642" y="200" width="135" height="45" rx="0" fill="#E2F3F0" stroke="#FFFFFF" />
+  <text x="1709.5" y="228.1" fill="#16324A" font-size="16" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">Месяц 11</text>
+  <rect x="1777" y="200" width="135" height="45" rx="0" fill="#E2F3F0" stroke="#FFFFFF" />
+  <text x="1844.5" y="228.1" fill="#16324A" font-size="16" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">Месяц 12</text>
+  <rect x="40" y="245" width="252" height="72" rx="0" fill="#F1F5F9" stroke="#CEDAE3" />
+  <text x="54" y="286.95" fill="#16324A" font-size="17" font-weight="bold" font-family="Arial, sans-serif" text-anchor="start">Продукт и бэк-офисы</text>
+  <rect x="292" y="245" width="135" height="72" rx="0" fill="#FFFFFF" stroke="#CEDAE3" />
+  <rect x="427" y="245" width="135" height="72" rx="0" fill="#FFFFFF" stroke="#CEDAE3" />
+  <rect x="562" y="245" width="135" height="72" rx="0" fill="#F7FAFC" stroke="#CEDAE3" />
+  <rect x="697" y="245" width="135" height="72" rx="0" fill="#FFFFFF" stroke="#CEDAE3" />
+  <rect x="832" y="245" width="135" height="72" rx="0" fill="#FFFFFF" stroke="#CEDAE3" />
+  <rect x="967" y="245" width="135" height="72" rx="0" fill="#F7FAFC" stroke="#CEDAE3" />
+  <rect x="1102" y="245" width="135" height="72" rx="0" fill="#FFFFFF" stroke="#CEDAE3" />
+  <rect x="1237" y="245" width="135" height="72" rx="0" fill="#FFFFFF" stroke="#CEDAE3" />
+  <rect x="1372" y="245" width="135" height="72" rx="0" fill="#F7FAFC" stroke="#CEDAE3" />
+  <rect x="1507" y="245" width="135" height="72" rx="0" fill="#FFFFFF" stroke="#CEDAE3" />
+  <rect x="1642" y="245" width="135" height="72" rx="0" fill="#FFFFFF" stroke="#CEDAE3" />
+  <rect x="1777" y="245" width="135" height="72" rx="0" fill="#F7FAFC" stroke="#CEDAE3" />
+  <rect x="40" y="317" width="252" height="72" rx="0" fill="#F1F5F9" stroke="#CEDAE3" />
+  <text x="54" y="358.95" fill="#16324A" font-size="17" font-weight="bold" font-family="Arial, sans-serif" text-anchor="start">АБС</text>
+  <rect x="292" y="317" width="135" height="72" rx="0" fill="#FFFFFF" stroke="#CEDAE3" />
+  <rect x="427" y="317" width="135" height="72" rx="0" fill="#FFFFFF" stroke="#CEDAE3" />
+  <rect x="562" y="317" width="135" height="72" rx="0" fill="#F7FAFC" stroke="#CEDAE3" />
+  <rect x="697" y="317" width="135" height="72" rx="0" fill="#FFFFFF" stroke="#CEDAE3" />
+  <rect x="832" y="317" width="135" height="72" rx="0" fill="#FFFFFF" stroke="#CEDAE3" />
+  <rect x="967" y="317" width="135" height="72" rx="0" fill="#F7FAFC" stroke="#CEDAE3" />
+  <rect x="1102" y="317" width="135" height="72" rx="0" fill="#FFFFFF" stroke="#CEDAE3" />
+  <rect x="1237" y="317" width="135" height="72" rx="0" fill="#FFFFFF" stroke="#CEDAE3" />
+  <rect x="1372" y="317" width="135" height="72" rx="0" fill="#F7FAFC" stroke="#CEDAE3" />
+  <rect x="1507" y="317" width="135" height="72" rx="0" fill="#FFFFFF" stroke="#CEDAE3" />
+  <rect x="1642" y="317" width="135" height="72" rx="0" fill="#FFFFFF" stroke="#CEDAE3" />
+  <rect x="1777" y="317" width="135" height="72" rx="0" fill="#F7FAFC" stroke="#CEDAE3" />
+  <rect x="40" y="389" width="252" height="72" rx="0" fill="#F1F5F9" stroke="#CEDAE3" />
+  <text x="54" y="430.95" fill="#16324A" font-size="17" font-weight="bold" font-family="Arial, sans-serif" text-anchor="start">Сервис вкладов</text>
+  <rect x="292" y="389" width="135" height="72" rx="0" fill="#FFFFFF" stroke="#CEDAE3" />
+  <rect x="427" y="389" width="135" height="72" rx="0" fill="#FFFFFF" stroke="#CEDAE3" />
+  <rect x="562" y="389" width="135" height="72" rx="0" fill="#F7FAFC" stroke="#CEDAE3" />
+  <rect x="697" y="389" width="135" height="72" rx="0" fill="#FFFFFF" stroke="#CEDAE3" />
+  <rect x="832" y="389" width="135" height="72" rx="0" fill="#FFFFFF" stroke="#CEDAE3" />
+  <rect x="967" y="389" width="135" height="72" rx="0" fill="#F7FAFC" stroke="#CEDAE3" />
+  <rect x="1102" y="389" width="135" height="72" rx="0" fill="#FFFFFF" stroke="#CEDAE3" />
+  <rect x="1237" y="389" width="135" height="72" rx="0" fill="#FFFFFF" stroke="#CEDAE3" />
+  <rect x="1372" y="389" width="135" height="72" rx="0" fill="#F7FAFC" stroke="#CEDAE3" />
+  <rect x="1507" y="389" width="135" height="72" rx="0" fill="#FFFFFF" stroke="#CEDAE3" />
+  <rect x="1642" y="389" width="135" height="72" rx="0" fill="#FFFFFF" stroke="#CEDAE3" />
+  <rect x="1777" y="389" width="135" height="72" rx="0" fill="#F7FAFC" stroke="#CEDAE3" />
+  <rect x="40" y="461" width="252" height="72" rx="0" fill="#F1F5F9" stroke="#CEDAE3" />
+  <text x="54" y="502.95" fill="#16324A" font-size="17" font-weight="bold" font-family="Arial, sans-serif" text-anchor="start">Сайт и интернет-банк</text>
+  <rect x="292" y="461" width="135" height="72" rx="0" fill="#FFFFFF" stroke="#CEDAE3" />
+  <rect x="427" y="461" width="135" height="72" rx="0" fill="#FFFFFF" stroke="#CEDAE3" />
+  <rect x="562" y="461" width="135" height="72" rx="0" fill="#F7FAFC" stroke="#CEDAE3" />
+  <rect x="697" y="461" width="135" height="72" rx="0" fill="#FFFFFF" stroke="#CEDAE3" />
+  <rect x="832" y="461" width="135" height="72" rx="0" fill="#FFFFFF" stroke="#CEDAE3" />
+  <rect x="967" y="461" width="135" height="72" rx="0" fill="#F7FAFC" stroke="#CEDAE3" />
+  <rect x="1102" y="461" width="135" height="72" rx="0" fill="#FFFFFF" stroke="#CEDAE3" />
+  <rect x="1237" y="461" width="135" height="72" rx="0" fill="#FFFFFF" stroke="#CEDAE3" />
+  <rect x="1372" y="461" width="135" height="72" rx="0" fill="#F7FAFC" stroke="#CEDAE3" />
+  <rect x="1507" y="461" width="135" height="72" rx="0" fill="#FFFFFF" stroke="#CEDAE3" />
+  <rect x="1642" y="461" width="135" height="72" rx="0" fill="#FFFFFF" stroke="#CEDAE3" />
+  <rect x="1777" y="461" width="135" height="72" rx="0" fill="#F7FAFC" stroke="#CEDAE3" />
+  <rect x="40" y="533" width="252" height="72" rx="0" fill="#F1F5F9" stroke="#CEDAE3" />
+  <text x="54" y="574.95" fill="#16324A" font-size="17" font-weight="bold" font-family="Arial, sans-serif" text-anchor="start">СМС-шлюз</text>
+  <rect x="292" y="533" width="135" height="72" rx="0" fill="#FFFFFF" stroke="#CEDAE3" />
+  <rect x="427" y="533" width="135" height="72" rx="0" fill="#FFFFFF" stroke="#CEDAE3" />
+  <rect x="562" y="533" width="135" height="72" rx="0" fill="#F7FAFC" stroke="#CEDAE3" />
+  <rect x="697" y="533" width="135" height="72" rx="0" fill="#FFFFFF" stroke="#CEDAE3" />
+  <rect x="832" y="533" width="135" height="72" rx="0" fill="#FFFFFF" stroke="#CEDAE3" />
+  <rect x="967" y="533" width="135" height="72" rx="0" fill="#F7FAFC" stroke="#CEDAE3" />
+  <rect x="1102" y="533" width="135" height="72" rx="0" fill="#FFFFFF" stroke="#CEDAE3" />
+  <rect x="1237" y="533" width="135" height="72" rx="0" fill="#FFFFFF" stroke="#CEDAE3" />
+  <rect x="1372" y="533" width="135" height="72" rx="0" fill="#F7FAFC" stroke="#CEDAE3" />
+  <rect x="1507" y="533" width="135" height="72" rx="0" fill="#FFFFFF" stroke="#CEDAE3" />
+  <rect x="1642" y="533" width="135" height="72" rx="0" fill="#FFFFFF" stroke="#CEDAE3" />
+  <rect x="1777" y="533" width="135" height="72" rx="0" fill="#F7FAFC" stroke="#CEDAE3" />
+  <rect x="40" y="605" width="252" height="72" rx="0" fill="#F1F5F9" stroke="#CEDAE3" />
+  <text x="54" y="646.95" fill="#16324A" font-size="17" font-weight="bold" font-family="Arial, sans-serif" text-anchor="start">Кол-центр банка</text>
+  <rect x="292" y="605" width="135" height="72" rx="0" fill="#FFFFFF" stroke="#CEDAE3" />
+  <rect x="427" y="605" width="135" height="72" rx="0" fill="#FFFFFF" stroke="#CEDAE3" />
+  <rect x="562" y="605" width="135" height="72" rx="0" fill="#F7FAFC" stroke="#CEDAE3" />
+  <rect x="697" y="605" width="135" height="72" rx="0" fill="#FFFFFF" stroke="#CEDAE3" />
+  <rect x="832" y="605" width="135" height="72" rx="0" fill="#FFFFFF" stroke="#CEDAE3" />
+  <rect x="967" y="605" width="135" height="72" rx="0" fill="#F7FAFC" stroke="#CEDAE3" />
+  <rect x="1102" y="605" width="135" height="72" rx="0" fill="#FFFFFF" stroke="#CEDAE3" />
+  <rect x="1237" y="605" width="135" height="72" rx="0" fill="#FFFFFF" stroke="#CEDAE3" />
+  <rect x="1372" y="605" width="135" height="72" rx="0" fill="#F7FAFC" stroke="#CEDAE3" />
+  <rect x="1507" y="605" width="135" height="72" rx="0" fill="#FFFFFF" stroke="#CEDAE3" />
+  <rect x="1642" y="605" width="135" height="72" rx="0" fill="#FFFFFF" stroke="#CEDAE3" />
+  <rect x="1777" y="605" width="135" height="72" rx="0" fill="#F7FAFC" stroke="#CEDAE3" />
+  <rect x="40" y="677" width="252" height="72" rx="0" fill="#F1F5F9" stroke="#CEDAE3" />
+  <text x="54" y="718.95" fill="#16324A" font-size="17" font-weight="bold" font-family="Arial, sans-serif" text-anchor="start">SFTP банка</text>
+  <rect x="292" y="677" width="135" height="72" rx="0" fill="#FFFFFF" stroke="#CEDAE3" />
+  <rect x="427" y="677" width="135" height="72" rx="0" fill="#FFFFFF" stroke="#CEDAE3" />
+  <rect x="562" y="677" width="135" height="72" rx="0" fill="#F7FAFC" stroke="#CEDAE3" />
+  <rect x="697" y="677" width="135" height="72" rx="0" fill="#FFFFFF" stroke="#CEDAE3" />
+  <rect x="832" y="677" width="135" height="72" rx="0" fill="#FFFFFF" stroke="#CEDAE3" />
+  <rect x="967" y="677" width="135" height="72" rx="0" fill="#F7FAFC" stroke="#CEDAE3" />
+  <rect x="1102" y="677" width="135" height="72" rx="0" fill="#FFFFFF" stroke="#CEDAE3" />
+  <rect x="1237" y="677" width="135" height="72" rx="0" fill="#FFFFFF" stroke="#CEDAE3" />
+  <rect x="1372" y="677" width="135" height="72" rx="0" fill="#F7FAFC" stroke="#CEDAE3" />
+  <rect x="1507" y="677" width="135" height="72" rx="0" fill="#FFFFFF" stroke="#CEDAE3" />
+  <rect x="1642" y="677" width="135" height="72" rx="0" fill="#FFFFFF" stroke="#CEDAE3" />
+  <rect x="1777" y="677" width="135" height="72" rx="0" fill="#F7FAFC" stroke="#CEDAE3" />
+  <rect x="40" y="749" width="252" height="72" rx="0" fill="#F1F5F9" stroke="#CEDAE3" />
+  <text x="54" y="790.95" fill="#16324A" font-size="17" font-weight="bold" font-family="Arial, sans-serif" text-anchor="start">Партнёрский центр</text>
+  <rect x="292" y="749" width="135" height="72" rx="0" fill="#FFFFFF" stroke="#CEDAE3" />
+  <rect x="427" y="749" width="135" height="72" rx="0" fill="#FFFFFF" stroke="#CEDAE3" />
+  <rect x="562" y="749" width="135" height="72" rx="0" fill="#F7FAFC" stroke="#CEDAE3" />
+  <rect x="697" y="749" width="135" height="72" rx="0" fill="#FFFFFF" stroke="#CEDAE3" />
+  <rect x="832" y="749" width="135" height="72" rx="0" fill="#FFFFFF" stroke="#CEDAE3" />
+  <rect x="967" y="749" width="135" height="72" rx="0" fill="#F7FAFC" stroke="#CEDAE3" />
+  <rect x="1102" y="749" width="135" height="72" rx="0" fill="#FFFFFF" stroke="#CEDAE3" />
+  <rect x="1237" y="749" width="135" height="72" rx="0" fill="#FFFFFF" stroke="#CEDAE3" />
+  <rect x="1372" y="749" width="135" height="72" rx="0" fill="#F7FAFC" stroke="#CEDAE3" />
+  <rect x="1507" y="749" width="135" height="72" rx="0" fill="#FFFFFF" stroke="#CEDAE3" />
+  <rect x="1642" y="749" width="135" height="72" rx="0" fill="#FFFFFF" stroke="#CEDAE3" />
+  <rect x="1777" y="749" width="135" height="72" rx="0" fill="#F7FAFC" stroke="#CEDAE3" />
+  <rect x="40" y="821" width="252" height="72" rx="0" fill="#F1F5F9" stroke="#CEDAE3" />
+  <text x="54" y="862.95" fill="#16324A" font-size="17" font-weight="bold" font-family="Arial, sans-serif" text-anchor="start">Кредитный конвейер</text>
+  <rect x="292" y="821" width="135" height="72" rx="0" fill="#FFFFFF" stroke="#CEDAE3" />
+  <rect x="427" y="821" width="135" height="72" rx="0" fill="#FFFFFF" stroke="#CEDAE3" />
+  <rect x="562" y="821" width="135" height="72" rx="0" fill="#F7FAFC" stroke="#CEDAE3" />
+  <rect x="697" y="821" width="135" height="72" rx="0" fill="#FFFFFF" stroke="#CEDAE3" />
+  <rect x="832" y="821" width="135" height="72" rx="0" fill="#FFFFFF" stroke="#CEDAE3" />
+  <rect x="967" y="821" width="135" height="72" rx="0" fill="#F7FAFC" stroke="#CEDAE3" />
+  <rect x="1102" y="821" width="135" height="72" rx="0" fill="#FFFFFF" stroke="#CEDAE3" />
+  <rect x="1237" y="821" width="135" height="72" rx="0" fill="#FFFFFF" stroke="#CEDAE3" />
+  <rect x="1372" y="821" width="135" height="72" rx="0" fill="#F7FAFC" stroke="#CEDAE3" />
+  <rect x="1507" y="821" width="135" height="72" rx="0" fill="#FFFFFF" stroke="#CEDAE3" />
+  <rect x="1642" y="821" width="135" height="72" rx="0" fill="#FFFFFF" stroke="#CEDAE3" />
+  <rect x="1777" y="821" width="135" height="72" rx="0" fill="#F7FAFC" stroke="#CEDAE3" />
+  <rect x="40" y="893" width="252" height="72" rx="0" fill="#F1F5F9" stroke="#CEDAE3" />
+  <text x="54" y="934.95" fill="#16324A" font-size="17" font-weight="bold" font-family="Arial, sans-serif" text-anchor="start">Скоринг</text>
+  <rect x="292" y="893" width="135" height="72" rx="0" fill="#FFFFFF" stroke="#CEDAE3" />
+  <rect x="427" y="893" width="135" height="72" rx="0" fill="#FFFFFF" stroke="#CEDAE3" />
+  <rect x="562" y="893" width="135" height="72" rx="0" fill="#F7FAFC" stroke="#CEDAE3" />
+  <rect x="697" y="893" width="135" height="72" rx="0" fill="#FFFFFF" stroke="#CEDAE3" />
+  <rect x="832" y="893" width="135" height="72" rx="0" fill="#FFFFFF" stroke="#CEDAE3" />
+  <rect x="967" y="893" width="135" height="72" rx="0" fill="#F7FAFC" stroke="#CEDAE3" />
+  <rect x="1102" y="893" width="135" height="72" rx="0" fill="#FFFFFF" stroke="#CEDAE3" />
+  <rect x="1237" y="893" width="135" height="72" rx="0" fill="#FFFFFF" stroke="#CEDAE3" />
+  <rect x="1372" y="893" width="135" height="72" rx="0" fill="#F7FAFC" stroke="#CEDAE3" />
+  <rect x="1507" y="893" width="135" height="72" rx="0" fill="#FFFFFF" stroke="#CEDAE3" />
+  <rect x="1642" y="893" width="135" height="72" rx="0" fill="#FFFFFF" stroke="#CEDAE3" />
+  <rect x="1777" y="893" width="135" height="72" rx="0" fill="#F7FAFC" stroke="#CEDAE3" />
+  <rect x="40" y="965" width="252" height="72" rx="0" fill="#F1F5F9" stroke="#CEDAE3" />
+  <text x="54" y="1006.95" fill="#16324A" font-size="17" font-weight="bold" font-family="Arial, sans-serif" text-anchor="start">Инфраструктура и QA</text>
+  <rect x="292" y="965" width="135" height="72" rx="0" fill="#FFFFFF" stroke="#CEDAE3" />
+  <rect x="427" y="965" width="135" height="72" rx="0" fill="#FFFFFF" stroke="#CEDAE3" />
+  <rect x="562" y="965" width="135" height="72" rx="0" fill="#F7FAFC" stroke="#CEDAE3" />
+  <rect x="697" y="965" width="135" height="72" rx="0" fill="#FFFFFF" stroke="#CEDAE3" />
+  <rect x="832" y="965" width="135" height="72" rx="0" fill="#FFFFFF" stroke="#CEDAE3" />
+  <rect x="967" y="965" width="135" height="72" rx="0" fill="#F7FAFC" stroke="#CEDAE3" />
+  <rect x="1102" y="965" width="135" height="72" rx="0" fill="#FFFFFF" stroke="#CEDAE3" />
+  <rect x="1237" y="965" width="135" height="72" rx="0" fill="#FFFFFF" stroke="#CEDAE3" />
+  <rect x="1372" y="965" width="135" height="72" rx="0" fill="#F7FAFC" stroke="#CEDAE3" />
+  <rect x="1507" y="965" width="135" height="72" rx="0" fill="#FFFFFF" stroke="#CEDAE3" />
+  <rect x="1642" y="965" width="135" height="72" rx="0" fill="#FFFFFF" stroke="#CEDAE3" />
+  <rect x="1777" y="965" width="135" height="72" rx="0" fill="#F7FAFC" stroke="#CEDAE3" />
+  <rect x="298" y="253" width="123" height="56" rx="6" fill="#E4EFFC" stroke="#8AB2DC" />
+  <text x="359.5" y="276.6" fill="#133D6C" font-size="16" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">Правила</text>
+  <text x="359.5" y="296.6" fill="#133D6C" font-size="16" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">ставок</text>
+  <rect x="433" y="253" width="258" height="56" rx="6" fill="#E4EFFC" stroke="#8AB2DC" />
+  <text x="562.0" y="276.6" fill="#133D6C" font-size="16" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">Форматы обмена</text>
+  <text x="562.0" y="296.6" fill="#133D6C" font-size="16" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">и доступы</text>
+  <rect x="838" y="253" width="258" height="56" rx="6" fill="#E4EFFC" stroke="#8AB2DC" />
+  <text x="967.0" y="276.6" fill="#133D6C" font-size="16" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">Пилот в отделениях</text>
+  <text x="967.0" y="296.6" fill="#133D6C" font-size="16" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">и обучение операторов</text>
+  <rect x="1108" y="253" width="258" height="56" rx="6" fill="#E2F3F0" stroke="#71B4A7" />
+  <text x="1237.0" y="276.6" fill="#064E46" font-size="16" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">Правила автоматического</text>
+  <text x="1237.0" y="296.6" fill="#064E46" font-size="16" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">открытия</text>
+  <rect x="1378" y="253" width="258" height="56" rx="6" fill="#E2F3F0" stroke="#71B4A7" />
+  <text x="1507.0" y="276.6" fill="#064E46" font-size="16" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">Критерии одобрения</text>
+  <text x="1507.0" y="296.6" fill="#064E46" font-size="16" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">и график рассмотрения</text>
+  <rect x="1783" y="253" width="123" height="56" rx="6" fill="#16324A" stroke="#16324A" />
+  <text x="1844.5" y="286.6" fill="#FFFFFF" font-size="16" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">Запуск</text>
+  <rect x="298" y="325" width="258" height="56" rx="6" fill="#FFF2DB" stroke="#DDA769" />
+  <text x="427.0" y="348.6" fill="#783A08" font-size="16" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">T1   Справочник, права</text>
+  <text x="427.0" y="368.6" fill="#783A08" font-size="16" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">и импорт из Excel</text>
+  <rect x="568" y="325" width="258" height="56" rx="6" fill="#E4EFFC" stroke="#8AB2DC" />
+  <text x="697.0" y="348.6" fill="#133D6C" font-size="16" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">Очередь заявок</text>
+  <text x="697.0" y="368.6" fill="#133D6C" font-size="16" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">и согласование</text>
+  <rect x="838" y="325" width="258" height="56" rx="6" fill="#E4EFFC" stroke="#8AB2DC" />
+  <text x="967.0" y="348.6" fill="#133D6C" font-size="16" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">События, сверка,</text>
+  <text x="967.0" y="368.6" fill="#133D6C" font-size="16" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">ручное открытие</text>
+  <rect x="1108" y="325" width="393" height="56" rx="6" fill="#E2F3F0" stroke="#71B4A7" />
+  <text x="1304.5" y="348.6" fill="#064E46" font-size="16" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">Автоматический расчёт и открытие</text>
+  <text x="1304.5" y="368.6" fill="#064E46" font-size="16" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">без бэк-офиса</text>
+  <rect x="1513" y="325" width="258" height="56" rx="6" fill="#E2F3F0" stroke="#71B4A7" />
+  <text x="1642.0" y="348.6" fill="#064E46" font-size="16" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">Поиск кредитных заявок</text>
+  <text x="1642.0" y="368.6" fill="#064E46" font-size="16" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">и защита от дублей</text>
+  <rect x="433" y="397" width="258" height="56" rx="6" fill="#FFF2DB" stroke="#DDA769" />
+  <text x="562.0" y="420.6" fill="#783A08" font-size="16" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">T2   Копия ставок</text>
+  <text x="562.0" y="440.6" fill="#783A08" font-size="16" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">и API кол-центра</text>
+  <rect x="703" y="397" width="258" height="56" rx="6" fill="#E4EFFC" stroke="#8AB2DC" />
+  <text x="832.0" y="430.6" fill="#133D6C" font-size="16" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">Заявки и СМС-код</text>
+  <rect x="973" y="397" width="123" height="56" rx="6" fill="#16324A" stroke="#16324A" />
+  <text x="1034.5" y="430.6" fill="#FFFFFF" font-size="16" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">MVP</text>
+  <rect x="1108" y="397" width="258" height="56" rx="6" fill="#E2F3F0" stroke="#71B4A7" />
+  <text x="1237.0" y="420.6" fill="#064E46" font-size="16" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">Проверка условий</text>
+  <text x="1237.0" y="440.6" fill="#064E46" font-size="16" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">и автоподтверждение</text>
+  <rect x="1378" y="397" width="258" height="56" rx="6" fill="#E2F3F0" stroke="#71B4A7" />
+  <text x="1507.0" y="430.6" fill="#064E46" font-size="16" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">Отказ от ручных шагов</text>
+  <rect x="433" y="469" width="258" height="56" rx="6" fill="#E4EFFC" stroke="#8AB2DC" />
+  <text x="562.0" y="502.6" fill="#133D6C" font-size="16" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">Каталог и формы</text>
+  <rect x="703" y="469" width="258" height="56" rx="6" fill="#E4EFFC" stroke="#8AB2DC" />
+  <text x="832.0" y="502.6" fill="#133D6C" font-size="16" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">Счета, код и статусы</text>
+  <rect x="973" y="469" width="123" height="56" rx="6" fill="#16324A" stroke="#16324A" />
+  <text x="1034.5" y="502.6" fill="#FFFFFF" font-size="16" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">MVP</text>
+  <rect x="1243" y="469" width="258" height="56" rx="6" fill="#E2F3F0" stroke="#71B4A7" />
+  <text x="1372.0" y="502.6" fill="#064E46" font-size="16" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">Открытие онлайн</text>
+  <rect x="1513" y="469" width="258" height="56" rx="6" fill="#E2F3F0" stroke="#71B4A7" />
+  <text x="1642.0" y="492.6" fill="#064E46" font-size="16" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">Кредитные формы</text>
+  <text x="1642.0" y="512.6" fill="#064E46" font-size="16" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">и предодобрение</text>
+  <rect x="298" y="541" width="258" height="56" rx="6" fill="#E4EFFC" stroke="#8AB2DC" />
+  <text x="427.0" y="564.6" fill="#133D6C" font-size="16" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">Доступ к шлюзу</text>
+  <text x="427.0" y="584.6" fill="#133D6C" font-size="16" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">и шаблоны</text>
+  <rect x="703" y="541" width="258" height="56" rx="6" fill="#E4EFFC" stroke="#8AB2DC" />
+  <text x="832.0" y="574.6" fill="#133D6C" font-size="16" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">Код, ставка и открытие</text>
+  <rect x="1378" y="541" width="258" height="56" rx="6" fill="#E2F3F0" stroke="#71B4A7" />
+  <text x="1507.0" y="574.6" fill="#064E46" font-size="16" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">Статусы кредита</text>
+  <rect x="568" y="613" width="258" height="56" rx="6" fill="#FFF2DB" stroke="#DDA769" />
+  <text x="697.0" y="636.6" fill="#783A08" font-size="16" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">T3   Получение ставок</text>
+  <text x="697.0" y="656.6" fill="#783A08" font-size="16" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">и карточка оператора</text>
+  <rect x="838" y="613" width="258" height="56" rx="6" fill="#E4EFFC" stroke="#8AB2DC" />
+  <text x="967.0" y="646.6" fill="#133D6C" font-size="16" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">Звонок по заявке с сайта</text>
+  <rect x="433" y="685" width="258" height="56" rx="6" fill="#FFF2DB" stroke="#DDA769" />
+  <text x="562.0" y="718.6" fill="#783A08" font-size="16" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">T4   SFTP и права</text>
+  <rect x="703" y="685" width="258" height="56" rx="6" fill="#FFF2DB" stroke="#DDA769" />
+  <text x="832.0" y="708.6" fill="#783A08" font-size="16" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">T5   Выгрузка CSV</text>
+  <text x="832.0" y="728.6" fill="#783A08" font-size="16" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">из сервиса вкладов</text>
+  <rect x="703" y="757" width="123" height="56" rx="6" fill="#FFF2DB" stroke="#DDA769" />
+  <text x="764.5" y="780.6" fill="#783A08" font-size="16" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">T6   Импорт</text>
+  <text x="764.5" y="800.6" fill="#783A08" font-size="16" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">и квитанции</text>
+  <rect x="838" y="757" width="123" height="56" rx="6" fill="#FFF2DB" stroke="#DDA769" />
+  <text x="899.5" y="780.6" fill="#783A08" font-size="16" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">T7   Поиск</text>
+  <text x="899.5" y="800.6" fill="#783A08" font-size="16" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">и скрипт</text>
+  <rect x="1108" y="829" width="258" height="56" rx="6" fill="#E2F3F0" stroke="#71B4A7" />
+  <text x="1237.0" y="862.6" fill="#064E46" font-size="16" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">API и каталог условий</text>
+  <rect x="1378" y="829" width="258" height="56" rx="6" fill="#E2F3F0" stroke="#71B4A7" />
+  <text x="1507.0" y="852.6" fill="#064E46" font-size="16" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">Заявки, поиск и очередь</text>
+  <text x="1507.0" y="872.6" fill="#064E46" font-size="16" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">предодобренных</text>
+  <rect x="1648" y="829" width="258" height="56" rx="6" fill="#E2F3F0" stroke="#71B4A7" />
+  <text x="1777.0" y="852.6" fill="#064E46" font-size="16" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">Решение за день</text>
+  <text x="1777.0" y="872.6" fill="#064E46" font-size="16" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">и сверка с АБС</text>
+  <rect x="1108" y="901" width="258" height="56" rx="6" fill="#E2F3F0" stroke="#71B4A7" />
+  <text x="1237.0" y="934.6" fill="#064E46" font-size="16" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">Профиль для БКИ</text>
+  <rect x="1378" y="901" width="258" height="56" rx="6" fill="#E2F3F0" stroke="#71B4A7" />
+  <text x="1507.0" y="924.6" fill="#064E46" font-size="16" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">Ночной расчёт</text>
+  <text x="1507.0" y="944.6" fill="#064E46" font-size="16" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">и проверка изменений</text>
+  <rect x="1648" y="901" width="123" height="56" rx="6" fill="#E2F3F0" stroke="#71B4A7" />
+  <text x="1709.5" y="924.6" fill="#064E46" font-size="16" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">Проверка</text>
+  <text x="1709.5" y="944.6" fill="#064E46" font-size="16" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">нагрузки</text>
+  <rect x="298" y="973" width="393" height="56" rx="6" fill="#E4EFFC" stroke="#8AB2DC" />
+  <text x="494.5" y="1006.6" fill="#133D6C" font-size="16" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">Два ЦОД, балансировка и репликация</text>
+  <rect x="703" y="973" width="258" height="56" rx="6" fill="#E4EFFC" stroke="#8AB2DC" />
+  <text x="832.0" y="1006.6" fill="#133D6C" font-size="16" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">Нагрузка и отказ ЦОД</text>
+  <rect x="973" y="973" width="123" height="56" rx="6" fill="#FFF2DB" stroke="#DDA769" />
+  <text x="1034.5" y="996.6" fill="#783A08" font-size="16" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">T8   Сверка</text>
+  <text x="1034.5" y="1016.6" fill="#783A08" font-size="16" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">ставок</text>
+  <rect x="1108" y="973" width="393" height="56" rx="6" fill="#E2F3F0" stroke="#71B4A7" />
+  <text x="1304.5" y="1006.6" fill="#064E46" font-size="16" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">Тесты автоматического открытия</text>
+  <rect x="1513" y="973" width="258" height="56" rx="6" fill="#E2F3F0" stroke="#71B4A7" />
+  <text x="1642.0" y="996.6" fill="#064E46" font-size="16" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">Сквозные тесты</text>
+  <text x="1642.0" y="1016.6" fill="#064E46" font-size="16" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">и пилот кредитов</text>
+  <rect x="1783" y="973" width="123" height="56" rx="6" fill="#16324A" stroke="#16324A" />
+  <text x="1844.5" y="1006.6" fill="#FFFFFF" font-size="16" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">Приёмка</text>
+  <rect x="1101" y="245" width="3" height="792" rx="0" fill="#16324A" stroke="none" />
+  <rect x="40" y="1068" width="924" height="43" rx="0" fill="#205992" stroke="none" />
+  <text x="54" y="1095.8" fill="#FFFFFF" font-size="18" font-weight="bold" font-family="Arial, sans-serif" text-anchor="start">Месяц 6    /    MVP</text>
+  <rect x="40" y="1111" width="924" height="84" rx="0" fill="#E4EFFC" stroke="none" />
+  <text x="54" y="1148.45" fill="#16324A" font-size="17" font-weight="normal" font-family="Arial, sans-serif" text-anchor="start">Клиент отправляет заявку онлайн. Менеджер подтверждает условия в АБС.</text>
+  <text x="54" y="1169.45" fill="#16324A" font-size="17" font-weight="normal" font-family="Arial, sans-serif" text-anchor="start">Оба кол-центра называют одинаковую ставку по одному продукту.</text>
+  <rect x="976" y="1068" width="936" height="43" rx="0" fill="#006F64" stroke="none" />
+  <text x="990" y="1095.8" fill="#FFFFFF" font-size="18" font-weight="bold" font-family="Arial, sans-serif" text-anchor="start">Месяц 12    /    Целевой процесс</text>
+  <rect x="976" y="1111" width="936" height="84" rx="0" fill="#E2F3F0" stroke="none" />
+  <text x="990" y="1148.45" fill="#16324A" font-size="17" font-weight="normal" font-family="Arial, sans-serif" text-anchor="start">Вклад открывается онлайн автоматически, в офисе достаточно фронт-офиса.</text>
+  <text x="990" y="1169.45" fill="#16324A" font-size="17" font-weight="normal" font-family="Arial, sans-serif" text-anchor="start">По кредиту из обоих каналов клиент получает решение за день при наличии данных.</text>
+  <text x="41" y="1260.4" fill="#16324A" font-size="24" font-weight="bold" font-family="Arial, sans-serif" text-anchor="start">Что нужно для запуска консультаций</text>
+  <text x="41" y="1296.95" fill="#496479" font-size="17" font-weight="normal" font-family="Arial, sans-serif" text-anchor="start">Стрелки показывают, что одна команда передаёт другой. Для начала разработки достаточно примера данных. Для сверки нужны работающие системы.</text>
+  <rect x="40" y="1336" width="248" height="81" rx="7" fill="#FFF2DB" stroke="#DDA769" />
+  <text x="164.0" y="1370.95" fill="#16324A" font-size="17" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">T1   Ставки в АБС</text>
+  <text x="164.0" y="1395.25" fill="#496479" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Бэк-офисы и ИТ</text>
+  <rect x="442" y="1336" width="248" height="81" rx="7" fill="#FFF2DB" stroke="#DDA769" />
+  <text x="566.0" y="1370.95" fill="#16324A" font-size="17" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">T2   API ставок</text>
+  <text x="566.0" y="1395.25" fill="#496479" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Сервис вкладов</text>
+  <rect x="844" y="1336" width="248" height="81" rx="7" fill="#FFF2DB" stroke="#DDA769" />
+  <text x="968.0" y="1370.95" fill="#16324A" font-size="17" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">T3   Поиск в банке</text>
+  <text x="968.0" y="1395.25" fill="#496479" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Подрядчик кол-центра</text>
+  <rect x="40" y="1516" width="248" height="81" rx="7" fill="#FFF2DB" stroke="#DDA769" />
+  <text x="164.0" y="1550.95" fill="#16324A" font-size="17" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">T4   Доступ к SFTP</text>
+  <text x="164.0" y="1575.25" fill="#496479" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Инфраструктура</text>
+  <rect x="442" y="1516" width="248" height="81" rx="7" fill="#FFF2DB" stroke="#DDA769" />
+  <text x="566.0" y="1550.95" fill="#16324A" font-size="17" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">T5   Экспорт CSV</text>
+  <text x="566.0" y="1575.25" fill="#496479" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Сервис вкладов</text>
+  <rect x="844" y="1516" width="248" height="81" rx="7" fill="#FFF2DB" stroke="#DDA769" />
+  <text x="968.0" y="1550.95" fill="#16324A" font-size="17" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">T6   Импорт CSV</text>
+  <text x="968.0" y="1575.25" fill="#496479" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Система партнёра</text>
+  <rect x="1246" y="1516" width="248" height="81" rx="7" fill="#FFF2DB" stroke="#DDA769" />
+  <text x="1370.0" y="1550.95" fill="#16324A" font-size="17" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">T7   Поиск у партнёра</text>
+  <text x="1370.0" y="1575.25" fill="#496479" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Операторы и разработчики</text>
+  <rect x="1664" y="1336" width="248" height="81" rx="7" fill="#E2F3F0" stroke="#71B4A7" />
+  <text x="1788.0" y="1370.95" fill="#16324A" font-size="17" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">T8   Сверка ставок</text>
+  <text x="1788.0" y="1395.25" fill="#496479" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Оба центра и QA</text>
+  <polyline points="288,1376.5 442,1376.5" stroke="#496479" fill="none" stroke-width="1.7" />
+  <polygon points="442,1376.5 432.0,1381.0 432.0,1372.0" fill="#496479" />
+  <rect x="307.0" y="1365.0" width="116" height="23" rx="3" fill="#FFFFFF" stroke="none" />
+  <text x="365.0" y="1381.75" fill="#496479" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Формат ставок</text>
+  <polyline points="690,1376.5 844,1376.5" stroke="#496479" fill="none" stroke-width="1.7" />
+  <polygon points="844,1376.5 834.0,1381.0 834.0,1372.0" fill="#496479" />
+  <rect x="708.5" y="1365.0" width="117" height="23" rx="3" fill="#FFFFFF" stroke="none" />
+  <text x="767.0" y="1381.75" fill="#496479" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Пример ответа</text>
+  <polyline points="1092,1376.5 1664,1376.5" stroke="#496479" fill="none" stroke-width="1.7" />
+  <polygon points="1664,1376.5 1654.0,1381.0 1654.0,1372.0" fill="#496479" />
+  <rect x="1259.5" y="1365.0" width="237" height="23" rx="3" fill="#FFFFFF" stroke="none" />
+  <text x="1378.0" y="1381.75" fill="#496479" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Рабочее место оператора банка</text>
+  <polyline points="288,1556.5 442,1556.5" stroke="#496479" fill="none" stroke-width="1.7" />
+  <polygon points="442,1556.5 432.0,1561.0 432.0,1552.0" fill="#496479" />
+  <rect x="301.5" y="1545.0" width="127" height="23" rx="3" fill="#FFFFFF" stroke="none" />
+  <text x="365.0" y="1561.75" fill="#496479" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Доступ к папкам</text>
+  <polyline points="501.52,1417 501.52,1516" stroke="#496479" fill="none" stroke-width="1.7" />
+  <polygon points="501.52,1516 497.02,1506.0 506.02,1506.0" fill="#496479" />
+  <rect x="429.52" y="1455.0" width="144" height="23" rx="3" fill="#FFFFFF" stroke="none" />
+  <text x="501.52" y="1471.75" fill="#496479" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Публичные ставки</text>
+  <polyline points="690,1556.5 844,1556.5" stroke="#496479" fill="none" stroke-width="1.7" />
+  <polygon points="844,1556.5 834.0,1561.0 834.0,1552.0" fill="#496479" />
+  <rect x="706.0" y="1545.0" width="122" height="23" rx="3" fill="#FFFFFF" stroke="none" />
+  <text x="767.0" y="1561.75" fill="#496479" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Тестовый файл</text>
+  <polyline points="164.0,1597 164,1644 968,1644 968.0,1597" stroke="#496479" fill="none" stroke-width="1.7" />
+  <polygon points="968.0,1597 972.5,1607.0 963.5,1607.0" fill="#496479" />
+  <rect x="474.5" y="1632.5" width="183" height="23" rx="3" fill="#FFFFFF" stroke="none" />
+  <text x="566.0" y="1649.25" fill="#496479" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Доступ партнёра к SFTP</text>
+  <polyline points="1092,1556.5 1246,1556.5" stroke="#496479" fill="none" stroke-width="1.7" />
+  <polygon points="1246,1556.5 1236.0,1561.0 1236.0,1552.0" fill="#496479" />
+  <rect x="1121.0" y="1545.0" width="96" height="23" rx="3" fill="#FFFFFF" stroke="none" />
+  <text x="1169.0" y="1561.75" fill="#496479" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Справочник</text>
+  <polyline points="1494,1556.5 1845.04,1556.5 1845.04,1417" stroke="#496479" fill="none" stroke-width="1.7" />
+  <polygon points="1845.04,1417 1849.54,1427.0 1840.54,1427.0" fill="#496479" />
+  <rect x="1571.5" y="1545.0" width="185" height="23" rx="3" fill="#FFFFFF" stroke="none" />
+  <text x="1664.0" y="1561.75" fill="#496479" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Рабочее место партнёра</text>
+  <polyline points="660.24,1516 660.24,1466 1726,1466 1726.0,1417" stroke="#496479" fill="none" stroke-width="1.7" />
+  <polygon points="1726.0,1417 1730.5,1427.0 1721.5,1427.0" fill="#496479" />
+  <rect x="962.0" y="1454.5" width="356" height="23" rx="3" fill="#FFFFFF" stroke="none" />
+  <text x="1140.0" y="1471.25" fill="#496479" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Автоматическая выгрузка и обработка квитанций</text>
+</svg>

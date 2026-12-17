@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1810" height="1060" viewBox="0 0 1810 1060">
+  <title>Как общая ставка попадает к оператору</title>
+  <rect width="1810" height="1060" fill="#FFFFFF" />
+  <text x="41" y="38.9" fill="#006F64" font-size="14" font-weight="bold" font-family="Arial, sans-serif" text-anchor="start">БАНК «СТАНДАРТ»    /    04     КОЛ-ЦЕНТРЫ                                      C4   •   3     КОМПОНЕНТЫ</text>
+  <text x="41" y="79.5" fill="#16324A" font-size="30" font-weight="bold" font-family="Arial, sans-serif" text-anchor="start">Как общая ставка попадает к оператору</text>
+  <text x="41" y="111.95" fill="#496479" font-size="17" font-weight="normal" font-family="Arial, sans-serif" text-anchor="start">Внутри пунктирной границы показаны только компоненты приложения вкладов, которые участвуют в публикации и выдаче ставок.</text>
+  <rect x="455" y="142" width="898" height="697" rx="10" fill="#F7FAFC" stroke="#8DA7BB" stroke-dasharray="6 4" />
+  <text x="474" y="166.25" fill="#205992" font-size="15" font-weight="bold" font-family="Arial, sans-serif" text-anchor="start">Приложение вкладов   /   Spring Boot</text>
+  <rect x="45" y="206" width="280" height="114" rx="9" fill="#E4EFFC" stroke="#8AB2DC" />
+  <text x="185.0" y="236.9" fill="#205992" font-size="14" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Контейнер · Spring Boot</text>
+  <text x="185.0" y="261.8" fill="#133D6C" font-size="18" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">Адаптер АБС</text>
+  <text x="185.0" y="282.25" fill="#133D6C" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Отправляет новую версию</text>
+  <text x="185.0" y="301.25" fill="#133D6C" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">после утверждения</text>
+  <rect x="525" y="206" width="280" height="114" rx="9" fill="#E2F3F0" stroke="#71B4A7" />
+  <text x="665.0" y="236.9" fill="#006F64" font-size="14" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Компонент</text>
+  <text x="665.0" y="261.8" fill="#064E46" font-size="18" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">Приём ставок</text>
+  <text x="665.0" y="282.25" fill="#064E46" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Проверяет версию, диапазоны</text>
+  <text x="665.0" y="301.25" fill="#064E46" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">сумм и сроки</text>
+  <rect x="1005" y="206" width="280" height="114" rx="9" fill="#E2F3F0" stroke="#71B4A7" />
+  <text x="1145.0" y="236.9" fill="#006F64" font-size="14" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Компонент</text>
+  <text x="1145.0" y="261.8" fill="#064E46" font-size="18" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">Отбор условий</text>
+  <text x="1145.0" y="282.25" fill="#064E46" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Оставляет публичные продукты</text>
+  <text x="1145.0" y="301.25" fill="#064E46" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">и разрешённые поля</text>
+  <rect x="1485" y="206" width="280" height="114" rx="9" fill="#E2F3F0" stroke="#71B4A7" />
+  <text x="1625.0" y="236.9" fill="#006F64" font-size="14" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">База данных · MS SQL</text>
+  <text x="1625.0" y="261.8" fill="#064E46" font-size="18" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">База вкладов</text>
+  <text x="1625.0" y="282.25" fill="#064E46" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Версии ставок, состояние</text>
+  <text x="1625.0" y="301.25" fill="#064E46" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">отправки и квитанции</text>
+  <rect x="45" y="444" width="280" height="114" rx="9" fill="#E4EFFC" stroke="#8AB2DC" />
+  <text x="185.0" y="474.9" fill="#205992" font-size="14" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Контейнер · Spring Boot</text>
+  <text x="185.0" y="499.8" fill="#133D6C" font-size="18" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">Кол-центр банка</text>
+  <text x="185.0" y="520.25" fill="#133D6C" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Показывает результат</text>
+  <text x="185.0" y="539.25" fill="#133D6C" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">оператору в React</text>
+  <rect x="525" y="444" width="280" height="114" rx="9" fill="#E2F3F0" stroke="#71B4A7" />
+  <text x="665.0" y="474.9" fill="#006F64" font-size="14" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Компонент</text>
+  <text x="665.0" y="499.8" fill="#064E46" font-size="18" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">API для кол-центра</text>
+  <text x="665.0" y="520.25" fill="#064E46" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Проверяет доступ, возвращает</text>
+  <text x="665.0" y="539.25" fill="#064E46" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">условия и номер версии</text>
+  <rect x="1005" y="444" width="280" height="114" rx="9" fill="#E2F3F0" stroke="#71B4A7" />
+  <text x="1145.0" y="474.9" fill="#006F64" font-size="14" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Компонент</text>
+  <text x="1145.0" y="499.8" fill="#064E46" font-size="18" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">Публичный каталог</text>
+  <text x="1145.0" y="520.25" fill="#064E46" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Выбирает комплект ставок</text>
+  <text x="1145.0" y="539.25" fill="#064E46" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">по версии и дате</text>
+  <rect x="45" y="682" width="280" height="114" rx="9" fill="#E4EFFC" stroke="#8AB2DC" />
+  <text x="185.0" y="712.9" fill="#205992" font-size="14" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Контейнер</text>
+  <text x="185.0" y="737.8" fill="#133D6C" font-size="18" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">SFTP банка</text>
+  <text x="185.0" y="758.25" fill="#133D6C" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Папки для публикаций</text>
+  <text x="185.0" y="777.25" fill="#133D6C" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">и ответов партнёра</text>
+  <rect x="525" y="682" width="280" height="114" rx="9" fill="#E2F3F0" stroke="#71B4A7" />
+  <text x="665.0" y="712.9" fill="#006F64" font-size="14" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Компонент</text>
+  <text x="665.0" y="737.8" fill="#064E46" font-size="18" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">Обмен с партнёром</text>
+  <text x="665.0" y="758.25" fill="#064E46" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Загружает файл, проверяет</text>
+  <text x="665.0" y="777.25" fill="#064E46" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">квитанцию и повторяет сбои</text>
+  <rect x="1005" y="682" width="280" height="114" rx="9" fill="#E2F3F0" stroke="#71B4A7" />
+  <text x="1145.0" y="712.9" fill="#006F64" font-size="14" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Компонент</text>
+  <text x="1145.0" y="737.8" fill="#064E46" font-size="18" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">Экспорт CSV</text>
+  <text x="1145.0" y="758.25" fill="#064E46" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Собирает полный файл одной</text>
+  <text x="1145.0" y="777.25" fill="#064E46" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">версии и контрольную сумму</text>
+  <rect x="1485" y="682" width="280" height="114" rx="9" fill="#F0F2F5" stroke="#A8B4C0" />
+  <text x="1625.0" y="712.9" fill="#53677A" font-size="14" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Внешняя система</text>
+  <text x="1625.0" y="737.8" fill="#2F4559" font-size="18" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">Система партнёра</text>
+  <text x="1625.0" y="758.25" fill="#2F4559" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Забирает файл, проверяет</text>
+  <text x="1625.0" y="777.25" fill="#2F4559" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">и возвращает квитанцию</text>
+  <polyline points="325,263.0 525,263.0" stroke="#496479" fill="none" stroke-width="1.7" />
+  <polygon points="525,263.0 515.0,267.5 515.0,258.5" fill="#496479" />
+  <rect x="362.0" y="251.5" width="126" height="23" rx="3" fill="#FFFFFF" stroke="none" />
+  <text x="425.0" y="268.25" fill="#496479" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Версия · HTTPS</text>
+  <polyline points="805,263.0 1005,263.0" stroke="#496479" fill="none" stroke-width="1.7" />
+  <polygon points="1005,263.0 995.0,267.5 995.0,258.5" fill="#496479" />
+  <rect x="868.5" y="251.5" width="73" height="23" rx="3" fill="#FFFFFF" stroke="none" />
+  <text x="905.0" y="268.25" fill="#496479" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Условия</text>
+  <polyline points="1285,263.0 1485,263.0" stroke="#496479" fill="none" stroke-width="1.7" />
+  <polygon points="1485,263.0 1475.0,267.5 1475.0,258.5" fill="#496479" />
+  <rect x="1316.0" y="242.0" width="138" height="42" rx="3" fill="#FFFFFF" stroke="none" />
+  <text x="1385.0" y="258.75" fill="#496479" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Снимок и задание</text>
+  <text x="1385.0" y="277.75" fill="#496479" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">SQL</text>
+  <polyline points="325,501.0 525,501.0" stroke="#496479" fill="none" stroke-width="1.7" />
+  <polygon points="525,501.0 515.0,505.5 515.0,496.5" fill="#496479" />
+  <polygon points="325,501.0 335.0,496.5 335.0,505.5" fill="#496479" />
+  <rect x="357.5" y="489.5" width="135" height="23" rx="3" fill="#FFFFFF" stroke="none" />
+  <text x="425.0" y="506.25" fill="#496479" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Условия · HTTPS</text>
+  <polyline points="805,501.0 1005,501.0" stroke="#496479" fill="none" stroke-width="1.7" />
+  <polygon points="1005,501.0 995.0,505.5 995.0,496.5" fill="#496479" />
+  <polygon points="805,501.0 815.0,496.5 815.0,505.5" fill="#496479" />
+  <rect x="848.5" y="489.5" width="113" height="23" rx="3" fill="#FFFFFF" stroke="none" />
+  <text x="905.0" y="506.25" fill="#496479" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Запрос ставки</text>
+  <polyline points="1285,501.0 1552.2,501 1552.2,320" stroke="#496479" fill="none" stroke-width="1.7" />
+  <polygon points="1552.2,320 1556.7,330.0 1547.7,330.0" fill="#496479" />
+  <rect x="1363.0" y="489.5" width="106" height="23" rx="3" fill="#FFFFFF" stroke="none" />
+  <text x="1416.0" y="506.25" fill="#496479" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Чтение · SQL</text>
+  <polyline points="1145.0,682 1145.0,558" stroke="#496479" fill="none" stroke-width="1.7" />
+  <polygon points="1145.0,558 1149.5,568.0 1140.5,568.0" fill="#496479" />
+  <polygon points="1145.0,682 1140.5,672.0 1149.5,672.0" fill="#496479" />
+  <rect x="1089.0" y="638.5" width="112" height="23" rx="3" fill="#FFFFFF" stroke="none" />
+  <text x="1145.0" y="655.25" fill="#496479" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Выбор версии</text>
+  <polyline points="1005,739.0 805,739.0" stroke="#496479" fill="none" stroke-width="1.7" />
+  <polygon points="805,739.0 815.0,734.5 815.0,743.5" fill="#496479" />
+  <rect x="844.5" y="727.5" width="121" height="23" rx="3" fill="#FFFFFF" stroke="none" />
+  <text x="905.0" y="744.25" fill="#496479" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">CSV и SHA-256</text>
+  <polyline points="525,739.0 325,739.0" stroke="#496479" fill="none" stroke-width="1.7" />
+  <polygon points="325,739.0 335.0,734.5 335.0,743.5" fill="#496479" />
+  <polygon points="525,739.0 515.0,743.5 515.0,734.5" fill="#496479" />
+  <rect x="356.5" y="727.5" width="137" height="23" rx="3" fill="#FFFFFF" stroke="none" />
+  <text x="425.0" y="744.25" fill="#496479" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Файл и квитанция</text>
+  <polyline points="793.8,682 793.8,612 1714.6,612 1714.6,320" stroke="#496479" fill="none" stroke-width="1.7" />
+  <polygon points="1714.6,320 1719.1,330.0 1710.1,330.0" fill="#496479" />
+  <polygon points="793.8,682 789.3,672.0 798.3,672.0" fill="#496479" />
+  <rect x="1361.5" y="600.5" width="177" height="23" rx="3" fill="#FFFFFF" stroke="none" />
+  <text x="1450.0" y="617.25" fill="#496479" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Задание и статус · SQL</text>
+  <polyline points="185.0,796 185,897 1625,897 1625.0,796" stroke="#496479" fill="none" stroke-width="1.7" />
+  <polygon points="1625.0,796 1629.5,806.0 1620.5,806.0" fill="#496479" />
+  <polygon points="185.0,796 189.5,806.0 180.5,806.0" fill="#496479" />
+  <rect x="748.0" y="885.5" width="314" height="23" rx="3" fill="#FFFFFF" stroke="none" />
+  <text x="905.0" y="902.25" fill="#496479" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="middle">Выгрузка и подтверждение загрузки · SFTP</text>
+  <rect x="45" y="945" width="1720" height="68" rx="0" fill="#F1F5F9" stroke="none" />
+  <text x="59" y="984.95" fill="#496479" font-size="17" font-weight="normal" font-family="Arial, sans-serif" text-anchor="start">Партнёр подтверждает номер импортированной версии. Успешная запись файла на SFTP ещё не означает, что оператор уже видит новые ставки.</text>
+</svg>
